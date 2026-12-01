@@ -14,6 +14,7 @@ export const HERRAMIENTAS = [
   { href: '/ipc/', titulo: 'IPC y cesta de la compra', texto: 'Cuánto han subido los precios de cada producto y cuánto más te cuesta hoy lo mismo que hace un año.' },
   { href: '/ipc/cuanto-vale-hoy-tu-dinero/', titulo: '¿Cuánto vale hoy tu dinero?', texto: 'A cuánto equivale hoy una cantidad de cualquier año desde 2002, con la inflación del INE.' },
   { href: '/divisas/cambio-euro-hoy/', titulo: 'Cambio de divisas', texto: 'Cuánto vale hoy un euro en dólares, libras o pesos, con el cambio oficial del BCE y un conversor.' },
+  { href: '/hacienda/comprobar-loteria-navidad/', titulo: 'Comprobar la Lotería de Navidad', texto: 'Qué premio tiene tu número el 22 de diciembre, cuánto se queda Hacienda y cuánto cobras limpio.' },
   { href: '/hacienda/que-proponen-para-tu-caso-29n/', titulo: 'Elecciones del 29N: tu caso', texto: 'Marca tu situación y mira, partido a partido, lo que proponen en lo que te afecta.' },
   { href: '/gasolina/', titulo: 'Gasolineras más baratas', texto: 'El precio de la gasolina y el diésel hoy en tu provincia y dónde repostar más barato.' },
 ];
