@@ -1,8 +1,8 @@
 ---
-title: "Qué cambiaría en tu bolsillo con un Gobierno de PP y Vox tras el 29N"
-description: "En qué coinciden y en qué chocan PP y Vox sobre IRPF, IVA, pensiones, vivienda, energía y trabajo, y qué dicen las encuestas sobre esta mayoría."
+title: "PP y Vox suman mayoría: qué puede cambiar en tu bolsillo con el nuevo Gobierno"
+description: "PP y Vox tienen mayoría absoluta tras el 29N. Lo que proponen en IRPF, pensiones, vivienda, luz y trabajo, en qué chocan, y cuándo podría empezar a cambiar algo."
 date: 2026-10-20T17:00:00+02:00
-updated: 2026-11-13T10:30:00+01:00
+updated: 2026-12-04T20:00:00+01:00
 category: hacienda
 guia: true
 orden: 5
@@ -12,6 +12,10 @@ imageAlt: "Fachada del Congreso de los Diputados"
 imageCredit: "Yann Droneaud from Paris (France). / Wikimedia Commons (CC BY-SA 2.0)"
 imageCreditUrl: "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_05.jpg"
 sources:
+  - name: "Euronews: el bloque conservador gana las elecciones en España (29/11/2026)"
+    url: "https://es.euronews.com/2026/11/29/el-bloque-conservador-gana-las-elecciones-en-espana-y-abre-las-puertas-del-ejecutivo-a-la-"
+  - name: "Qué!: el PP ya negocia con Vox para la investidura en enero (01/12/2026)"
+    url: "https://www.que.es/2026/12/01/investidura-feijoo-vox-enero/"
   - name: "El Diario de Madrid: la Diputación Permanente convalida el Real Decreto-ley 29/2026 (35 a 34) y rechaza el 28/2026 (12/11/2026)"
     url: "https://www.eldiariodemadrid.es/articulo/vivienda/congreso-decretos-vivienda-prorroga-alquileres-renovacion-automatica/20261112162933146758.html"
   - name: "Infobae: el programa de Vox para el 29N, «Es sentido común», 115 medidas (12/11/2026)"
@@ -44,9 +48,18 @@ sources:
     url: "https://www.periodicodeibiza.es/noticias/nacional/2025/09/11/2467647/congreso-tumba-reduccion-jornada-laboral-prosperar-veto-vox-junts.html"
 ---
 
-Las encuestas privadas de octubre dan a **PP y Vox** juntos alrededor de **200 escaños**, por encima de la mayoría absoluta de 176. Esta guía explica en qué coinciden y en qué se diferencian sobre los temas que más notan los hogares, de cara a las elecciones del **29 de noviembre de 2026**. No es una predicción ni una recomendación de voto. Hay una guía igual para cada escenario y una [comparativa de todos](/hacienda/que-cambia-en-tu-bolsillo-segun-quien-gobierne-29n/).
+**PP y Vox suman mayoría absoluta** en el Congreso tras las elecciones del **29 de noviembre**: juntos superan los 176 escaños que hacen falta para investir a Alberto Núñez Feijóo. Esta guía explica lo que proponían los dos en los temas que más notan los hogares, en qué coinciden y en qué chocan. **Todavía no hay nada aprobado:** lo que cambie dependerá del acuerdo que firmen.
 
-**Actualizado el 13 de noviembre:** los dos partidos ya han publicado su programa: el PP el 10 de noviembre («La Reconstrucción Nacional», que detallamos en [si gobierna el PP](/hacienda/que-cambiaria-si-gobierna-el-pp-29n/)) y Vox el 12 de noviembre («Es sentido común», 115 medidas). Esta guía recoge lo que dicen los dos programas.
+## Qué pasa ahora y cuándo puede cambiar algo
+
+- **2 de diciembre:** el PP empezó a preparar la negociación con Vox. A 1 de diciembre no habían anunciado ninguna medida económica pactada, ni si Vox entrará en el Gobierno o lo apoyará desde fuera.
+- **23 de diciembre:** se constituyen el Congreso y el Senado.
+- **Enero de 2027:** es cuando se espera la investidura, si hay acuerdo.
+- **Mientras tanto**, el Gobierno de Pedro Sánchez sigue **en funciones**: no puede presentar Presupuestos ni proyectos de ley. Lo explicamos en [qué se congela con un Gobierno en funciones](/hacienda/gobierno-en-funciones-que-se-congela-29n/).
+
+Así que **ninguna de estas medidas llegará antes de 2027**, y las que necesitan cambiar una ley o los Presupuestos tardarán más.
+
+Los programas son del 10 de noviembre (PP, «La Reconstrucción Nacional», que detallamos en [lo que propone el PP](/hacienda/que-cambiaria-si-gobierna-el-pp-29n/)) y del 12 de noviembre (Vox, «Es sentido común», 115 medidas).
 
 ## Lo esencial
 
@@ -54,18 +67,7 @@ Las encuestas privadas de octubre dan a **PP y Vox** juntos alrededor de **200 e
 - **Chocan en el IRPF:** el PP propone actualizarlo con la inflación, que el salario mínimo no pague IRPF y una rebaja para los menores de 35; Vox, en su programa, bajarlo y simplificarlo con una rebaja por hijos, sin cifras (en octubre su portavoz económico habló de un mínimo exento de 22.000 €).
 - **Pensiones:** el PP promete subirlas con el IPC; Vox, pagarlas «como sea», y su programa no incluye el sistema mixto que planteaba uno de sus diputados.
 - **Vivienda:** los dos quieren derogar la Ley de Vivienda. El PP propone IVA del 4 % y avales para jóvenes; Vox, IVA del 0 % en la primera vivienda nueva, sin ITP en la usada y ayudas con «prioridad nacional».
-- **Qué se aprobaría** dependería de lo que pactaran. Si Vox entra en el Gobierno o solo apoya la investidura cambia cuánto pesa cada programa.
-
-## Qué dicen las encuestas
-
-| Encuesta | PP | Vox | PP + Vox |
-|---|---|---|---|
-| Sigma Dos (El Mundo, 1-14 de octubre) | 136 | 65 | 201 |
-| Media de 16 encuestas (Demócrata) | — | — | unos 204 |
-
-El **CIS** de octubre, que no publica escaños, sitúa primero al PSOE con el 34 % de los votos, frente al 22,2 % del PP y el 17,1 % de Vox. Las encuestas pueden fallar, y más a cinco semanas de las elecciones.
-
-Santiago Abascal confirmó el 11 de octubre contactos con Alberto Núñez Feijóo y puso tres condiciones para entenderse: que el PP rompa ciertos pactos con antiguos cargos socialistas, con partidos de Ceuta y algunas alianzas en el Parlamento Europeo. **Ninguna es económica.**
+- **Qué se apruebe** dependerá de lo que pacten. Si Vox entra en el Gobierno o solo apoya la investidura cambia cuánto pesa cada programa.
 
 ## Impuestos: dónde coinciden y dónde no
 
@@ -89,7 +91,7 @@ Pedro Sánchez acusa a PP y Vox de querer recortar las pensiones. Los dos lo nie
 - **PP (programa del 10 de noviembre):** **derogar la Ley de Vivienda**, un millón de hogares en la legislatura, licencias por silencio positivo en tres meses, **IVA del 4 %** en la primera vivienda para menores de 40, **avales de hasta el 20 %** del valor para la entrada y desalojo de okupas en 48 horas.
 - **Vox (programa del 12 de noviembre):** **derogar la Ley de Vivienda**, **IVA del 0 %** en la compra de la primera vivienda si es nueva y **bonificación del 100 % del ITP** si es usada, recuperar la deducción por vivienda habitual, liberalizar el suelo, ayudas al alquiler y vivienda pública con **«prioridad nacional»** y desalojo de okupas en menos de 24 horas.
 
-Los dos votaron el 2 de octubre **contra los decretos de alquiler** del Gobierno, junto a Junts. El decreto 29/2026, que topa las subidas del alquiler hasta 2027, se convalidó el 12 de noviembre por 35 votos a 34, con su voto en contra: un Gobierno de PP y Vox podría derogarlo. Lo explicamos en [vivienda y elecciones del 29N](/vivienda/vivienda-elecciones-29n-balance-y-propuestas/).
+Los dos votaron el 2 de octubre **contra los decretos de alquiler** del Gobierno, junto a Junts. El decreto 29/2026, que topa las subidas del alquiler hasta 2027, se convalidó el 12 de noviembre por 35 votos a 34, con su voto en contra: el nuevo Gobierno podría derogarlo. Lo explicamos en [vivienda y elecciones del 29N](/vivienda/vivienda-elecciones-29n-balance-y-propuestas/).
 
 ## Luz y gasolina
 
@@ -109,6 +111,9 @@ Los dos programas quitan el **calendario de cierre de las centrales nucleares** 
 ## Lo que queda por saber
 
 - **Las cifras** que faltan en los dos programas, sobre todo cuánto costarían las rebajas de impuestos.
-- **El tipo de acuerdo:** un Gobierno de coalición o un apoyo desde fuera, y qué medidas de cada uno entrarían.
+- **El tipo de acuerdo:** un Gobierno de coalición o un apoyo desde fuera, y qué medidas de cada uno entran.
+- **La fecha de la investidura** y, después, cuándo se presentan los primeros Presupuestos.
 
-*Información electoral divulgativa. No es una recomendación de voto: recogemos lo que dicen los partidos con su fuente.*
+Actualizaremos esta guía cuando PP y Vox cierren su acuerdo.
+
+*Información divulgativa: recogemos lo que dicen los partidos, con su fuente.*

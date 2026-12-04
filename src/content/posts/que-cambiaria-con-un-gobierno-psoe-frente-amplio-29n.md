@@ -2,7 +2,7 @@
 title: "Qué cambiaría en tu bolsillo con el PSOE y sus socios tras el 29N"
 description: "Lo que añaden Frente Amplio, Podemos y otros posibles socios del PSOE sobre alquiler, salario mínimo, jornada, impuestos y energía, y en qué no coinciden."
 date: 2026-10-20T17:00:00+02:00
-updated: 2026-11-13T10:30:00+01:00
+updated: 2026-12-04T20:00:00+01:00
 category: hacienda
 guia: true
 orden: 6
@@ -33,6 +33,8 @@ sources:
   - name: "Periódico de Ibiza (Europa Press): el Congreso tumba la reducción de jornada (10/09/2025)"
     url: "https://www.periodicodeibiza.es/noticias/nacional/2025/09/11/2467647/congreso-tumba-reduccion-jornada-laboral-prosperar-veto-vox-junts.html"
 ---
+
+**Actualización (4 de diciembre):** PP y Vox suman mayoría absoluta tras el 29N, así que este escenario no se dio. Lo que puede cambiar ahora lo explicamos en [qué puede cambiar con el Gobierno de PP y Vox](/hacienda/que-cambiaria-con-un-gobierno-pp-vox-29n/).
 
 Con las encuestas de octubre, el PSOE no podría gobernar solo: necesitaría al **Frente Amplio**, a **Podemos** y a otros partidos, como ERC, Junts, PNV o EH Bildu. Esta guía explica qué añaden esos posibles socios a lo que propone el PSOE, y en qué no coinciden, sobre los temas que más notan los hogares. No es una predicción ni una recomendación de voto. Lo que propone el PSOE por sí solo está en [qué cambiaría si gobierna el PSOE](/hacienda/que-cambiaria-si-gobierna-el-psoe-29n/), y todo junto, en la [comparativa](/hacienda/que-cambia-en-tu-bolsillo-segun-quien-gobierne-29n/).
 
