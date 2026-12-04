@@ -2,7 +2,7 @@
 title: "Qué cambia en tu bolsillo según quién gobierne tras el 29N"
 description: "IRPF, IVA, pensiones, alquiler, salario mínimo y luz: lo que proponen PP, PSOE, Vox y la izquierda, tema a tema, y qué combinaciones dan las encuestas."
 date: 2026-10-20T17:00:00+02:00
-updated: 2026-11-13T10:30:00+01:00
+updated: 2026-12-04T20:00:00+01:00
 category: hacienda
 guia: true
 orden: 2
@@ -43,6 +43,8 @@ sources:
   - name: "Moncloa.com: las propuestas económicas de Vox y PP para el 29N (16/10/2026)"
     url: "https://www.moncloa.com/2026/10/16/propuestas-economicas-vox-pp-29n-3449552/"
 ---
+
+**Actualización (4 de diciembre):** PP y Vox suman mayoría absoluta tras el 29N. Lo que puede cambiar ahora lo explicamos en [qué puede cambiar con el Gobierno de PP y Vox](/hacienda/que-cambiaria-con-un-gobierno-pp-vox-29n/).
 
 ¿Qué pasaría con tus impuestos, tu pensión, tu alquiler o tu sueldo según quién gobierne tras las elecciones del **29 de noviembre de 2026**? Esta comparativa pone lado a lado lo que ha propuesto cada partido sobre los temas que más notan los hogares. No es una predicción ni una recomendación de voto: recoge lo que dicen los partidos, con su fuente, para que puedas comparar.
 

@@ -2,7 +2,7 @@
 title: "Qué cambiaría en tu bolsillo si gobierna el PSOE tras el 29N"
 description: "Alquiler, pensiones, salario mínimo, jornada e impuestos: lo que ha propuesto el PSOE antes de las elecciones del 29 de noviembre y qué apoyos necesitaría."
 date: 2026-10-20T17:00:00+02:00
-updated: 2026-11-13T10:30:00+01:00
+updated: 2026-12-04T20:00:00+01:00
 category: hacienda
 guia: true
 orden: 4
@@ -33,6 +33,8 @@ sources:
   - name: "Infobae: así están los sondeos de las elecciones generales (20/10/2026)"
     url: "https://www.infobae.com/espana/2026/10/20/asi-estan-los-sondeos-de-las-elecciones-generales-de-espana-2026/"
 ---
+
+**Actualización (4 de diciembre):** PP y Vox suman mayoría absoluta tras el 29N, así que este escenario no se dio. Lo que puede cambiar ahora lo explicamos en [qué puede cambiar con el Gobierno de PP y Vox](/hacienda/que-cambiaria-con-un-gobierno-pp-vox-29n/).
 
 Esta guía reúne lo que el **PSOE** ha propuesto sobre los temas que más notan los hogares —vivienda, pensiones, trabajo, impuestos y energía— de cara a las elecciones generales del **29 de noviembre de 2026**. No es una predicción ni una recomendación de voto: recoge lo que el partido ha dicho y lo que ha hecho en el Gobierno, con su fecha. Hay una guía igual para cada escenario y una [comparativa de todos](/hacienda/que-cambia-en-tu-bolsillo-segun-quien-gobierne-29n/).
 
