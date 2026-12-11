@@ -4,6 +4,7 @@ description: "La oferta de 2026 trae 2.300 plazas libres de Administrativo del E
 date: 2026-10-19T16:20:00+02:00
 updated: 2026-11-13T20:00:00+01:00
 category: oposiciones
+noindex: true
 guia: true
 orden: 6
 tags: [oposiciones, administrativo-del-estado, age, c1, 2026]

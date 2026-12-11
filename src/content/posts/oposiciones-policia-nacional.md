@@ -4,6 +4,7 @@ description: "La convocatoria de 2026 de Policía Nacional tiene 2.704 plazas en
 date: 2026-10-19T16:21:00+02:00
 updated: 2026-11-14T11:30:00+01:00
 category: oposiciones
+noindex: true
 guia: true
 orden: 7
 tags: [oposiciones, policia-nacional, escala-basica, c1, 2026]
