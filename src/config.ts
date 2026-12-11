@@ -30,6 +30,20 @@ export const SITE = {
   hermanas: [{ nombre: 'Dinero en Claro', url: 'https://dineroenclaro.com/', texto: 'ahorro e inversión explicados con datos oficiales: depósitos, Letras del Tesoro, fondos, bolsa y planes de pensiones' }],
 };
 
+// Perfiles de la marca en redes, para el marcado «sameAs»: así Google y los buscadores con IA saben que la web
+// y estas cuentas son la misma marca. Se rellena solo con lo que haya en SITE.social.
+const _s = SITE.social as Record<string, string | undefined>;
+export const SAME_AS: string[] = [
+  _s.x && `https://x.com/${_s.x}`,
+  _s.instagram && `https://www.instagram.com/${_s.instagram}/`,
+  _s.tiktok && `https://www.tiktok.com/@${_s.tiktok}`,
+  _s.youtube && `https://www.youtube.com/@${_s.youtube}`,
+  _s.telegram && `https://t.me/${_s.telegram}`,
+  _s.facebook && `https://www.facebook.com/${_s.facebook}`,
+].filter(Boolean) as string[];
+export const ORG_ID = `${SITE.url}/#organizacion`;
+
+
 // Secciones. Las que tienen `abierta: false` todavía no salen en el menú.
 export const CATEGORIES = {
   luz: {
