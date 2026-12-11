@@ -1,0 +1,210 @@
+---
+import Base from '../../layouts/Base.astro';
+import Siguenos from '../../components/Siguenos.astro';
+import Compartir from '../../components/Compartir.astro';
+import { SITE } from '../../config';
+import { calcularFiniquito } from '../../lib/finiquito';
+
+const titulo = 'Calculadora de finiquito e indemnización por despido 2026';
+const descripcion = 'Calcula tu finiquito (sueldo del mes, vacaciones y pagas extra) y la indemnización por despido improcedente, objetivo o fin de contrato, con las reglas de 2026.';
+const url = `${SITE.url}/paro/calculadora-finiquito/`;
+const eur = (n: number, dec = 2) => n.toLocaleString('es-ES', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: 'always' } as any);
+
+// Ejemplo fijo para el texto (no depende de la fecha de hoy)
+const ej = calcularFiniquito({ brutoAnual: 28000, inicio: '2021-03-01', fin: '2026-12-15', motivo: 'improcedente', vacacionesDisfrutadas: 20, pagasProrrateadas: false, numPagas: 2 });
+const ejObj = calcularFiniquito({ brutoAnual: 28000, inicio: '2021-03-01', fin: '2026-12-15', motivo: 'objetivo', vacacionesDisfrutadas: 20, pagasProrrateadas: false, numPagas: 2 });
+
+const preguntas = [
+  { q: '¿Qué es el finiquito?', a: 'Lo que la empresa te debe al terminar la relación laboral, te vayas como te vayas: el sueldo de los días trabajados del último mes, las vacaciones que has generado y no has disfrutado y la parte de las pagas extra que aún no has cobrado. Se cobra siempre, también si te vas tú o te despiden por causas disciplinarias.' },
+  { q: '¿Cuál es la diferencia entre finiquito e indemnización?', a: 'El finiquito es dinero que ya has ganado trabajando. La indemnización es una compensación por perder el empleo y solo se cobra en algunos casos: despido improcedente (33 días por año), despido objetivo o ERE (20 días por año) y fin de un contrato temporal (12 días por año). Si te vas voluntariamente, no hay indemnización.' },
+  { q: '¿Cuánto es la indemnización por despido improcedente en 2026?', a: '33 días de salario por año trabajado, con un máximo de 24 mensualidades. Si empezaste a trabajar en la empresa antes del 12 de febrero de 2012, el tiempo anterior a esa fecha se paga a 45 días por año. El Gobierno negocia una reforma del despido, pero a día de hoy estas son las cifras que marca la ley.' },
+  { q: '¿El finiquito y la indemnización pagan impuestos?', a: 'El finiquito tributa como el sueldo: te retienen IRPF y cotizas a la Seguridad Social. La indemnización por despido está exenta de IRPF hasta el importe que fija la ley (con un máximo de 180.000 €); en el despido improcedente, siempre que se reconozca en el acto de conciliación o en una sentencia.' },
+  { q: '¿Tengo que firmar el finiquito?', a: 'Puedes firmarlo como «recibí» o añadir «no conforme» junto a tu firma si no estás de acuerdo con las cantidades o con el despido. Así conservas tu derecho a reclamar. Tienes 20 días hábiles para impugnar un despido.' },
+];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Empleo y paro', item: `${SITE.url}/paro/` },
+      { '@type': 'ListItem', position: 3, name: 'Calculadora de finiquito', item: url },
+    ],
+  },
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Calculadora de finiquito e indemnización por despido 2026', url, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: 'es-ES', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: preguntas.map((p) => ({ '@type': 'Question', name: p.q, acceptedAnswer: { '@type': 'Answer', text: p.a } })) },
+];
+---
+<Base title={titulo} description={descripcion} jsonLd={jsonLd}>
+  <nav class="breadcrumbs"><a href="/">Inicio</a> › <a href="/paro/">Empleo y paro</a></nav>
+  <article class="pagina">
+    <h1>Calculadora de finiquito e indemnización</h1>
+    <p class="lead">Pon tu sueldo, cuándo empezaste y cuándo terminas, y te decimos cuánto te corresponde de finiquito y, si te despiden, de indemnización. Con las reglas del Estatuto de los Trabajadores vigentes en 2026.</p>
+
+    <div class="calc">
+      <form id="calc-fin" novalidate>
+        <label class="campo"><span>Sueldo bruto al año</span><span class="u"><input name="bruto" type="number" inputmode="decimal" min="0" step="500" value="28000" /><i>€</i></span><small class="muted">Con las pagas extra. Es lo que pone tu contrato o la suma de tus nóminas brutas de un año.</small></label>
+        <label class="campo"><span>Fecha de alta en la empresa</span><input name="inicio" type="date" value="2021-03-01" /></label>
+        <label class="campo"><span>Último día trabajado</span><input name="fin" type="date" /></label>
+        <label class="campo"><span>¿Por qué termina?</span>
+          <select name="motivo">
+            <option value="improcedente">Despido improcedente (33 días por año)</option>
+            <option value="objetivo">Despido objetivo o ERE (20 días por año)</option>
+            <option value="temporal">Fin de contrato temporal (12 días por año)</option>
+            <option value="sin">Me voy yo o despido disciplinario procedente</option>
+          </select>
+        </label>
+        <label class="campo"><span>Vacaciones ya disfrutadas este año</span><span class="u"><input name="vacas" type="number" inputmode="numeric" min="0" max="60" step="1" value="20" /><i>días</i></span><small class="muted">Días naturales. Si tu convenio da más de 30 días al año, ponlo abajo.</small></label>
+        <label class="campo"><span>Vacaciones al año según tu convenio</span><span class="u"><input name="vacAnuales" type="number" inputmode="numeric" min="30" max="60" step="1" value="30" /><i>días</i></span></label>
+        <fieldset class="campo">
+          <legend>Pagas extra</legend>
+          <label class="radio"><input type="radio" name="pagas" value="2" checked /> Dos pagas extra (junio y Navidad)</label>
+          <label class="radio"><input type="radio" name="pagas" value="0" /> Prorrateadas en la nómina de cada mes</label>
+        </fieldset>
+      </form>
+      <section class="res" aria-live="polite">
+        <h2 class="etq">Total a cobrar</h2>
+        <p class="cifra"><span id="r-total">—</span> € <small>brutos</small></p>
+        <p id="r-error" class="aviso" hidden>Revisa las fechas: el último día tiene que ser posterior a la fecha de alta.</p>
+        <table class="desglose" id="r-tabla">
+          <tbody>
+            <tr class="grupo"><th scope="row">Finiquito</th><td id="r-finiquito">—</td></tr>
+            <tr><th scope="row" id="r-mes-txt">Sueldo del último mes</th><td id="r-mes">—</td></tr>
+            <tr><th scope="row" id="r-vac-txt">Vacaciones no disfrutadas</th><td id="r-vac">—</td></tr>
+            <tr><th scope="row">Parte de la paga extra</th><td id="r-pagas">—</td></tr>
+            <tr class="grupo"><th scope="row">Indemnización</th><td id="r-ind">—</td></tr>
+            <tr><th scope="row">Antigüedad</th><td id="r-ant">—</td></tr>
+            <tr><th scope="row">Días de indemnización</th><td id="r-dias">—</td></tr>
+            <tr><th scope="row">Salario diario</th><td id="r-diario">—</td></tr>
+          </tbody>
+        </table>
+        <p id="r-nota" class="muted small" hidden></p>
+        <p class="muted small">Importes brutos. Al finiquito se le retienen IRPF y la cotización a la Seguridad Social, como a una nómina. La indemnización legal está exenta de IRPF.</p>
+      </section>
+    </div>
+
+    <Compartir title={titulo} url={url} />
+
+    <section class="prose">
+      <h2>Qué entra en el finiquito</h2>
+      <p>El finiquito se cobra <strong>siempre</strong> que termina un contrato, también si te vas tú. Son tres partes:</p>
+      <ul>
+        <li><strong>El sueldo de los días trabajados</strong> del último mes que aún no has cobrado.</li>
+        <li><strong>Las vacaciones generadas y no disfrutadas.</strong> Por ley son 30 días naturales al año como mínimo, que se van acumulando a razón de unos 2,5 días por mes trabajado. Si ya has disfrutado más de las que te tocaban, la empresa puede descontártelas.</li>
+        <li><strong>La parte proporcional de las pagas extra</strong>, si no las cobras prorrateadas cada mes. La calculadora supone que la paga de junio se genera de enero a junio y la de Navidad de julio a diciembre, que es lo más habitual; tu convenio puede decir otra cosa.</li>
+      </ul>
+
+      <h2>Cuánto es la indemnización por despido</h2>
+      <div class="tabla-scroll">
+        <table class="ref">
+          <thead><tr><th scope="col">Cómo termina el contrato</th><th scope="col">Días por año</th><th scope="col">Máximo</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Despido improcedente</th><td>33</td><td>24 mensualidades</td></tr>
+            <tr><th scope="row">Despido improcedente, tiempo trabajado antes del 12-2-2012</th><td>45</td><td>42 mensualidades</td></tr>
+            <tr><th scope="row">Despido objetivo o colectivo (ERE)</th><td>20</td><td>12 mensualidades</td></tr>
+            <tr><th scope="row">Fin de contrato temporal</th><td>12</td><td>Sin tope</td></tr>
+            <tr><th scope="row">Baja voluntaria o despido disciplinario procedente</th><td>0</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Los años incompletos se cuentan por meses, y el mes empezado cuenta como entero. El <strong>salario diario</strong> es tu sueldo bruto anual, con las pagas extra, entre 365.</p>
+      <p>Si empezaste antes del 12 de febrero de 2012, ese tiempo se paga a 45 días por año y el resto a 33. El total no puede pasar de 720 días de sueldo, salvo que solo el tramo anterior a 2012 ya los supere: entonces cobras ese tramo, con un máximo de 42 mensualidades.</p>
+
+      <h2>Un ejemplo</h2>
+      <p>Con 28.000 € brutos al año en dos pagas extra, en la empresa desde el 1 de marzo de 2021 y despedido el 15 de diciembre de 2026, con 20 días de vacaciones ya disfrutados:</p>
+      <ul>
+        <li><strong>Finiquito:</strong> {eur(ej.finiquito, 0)} € ({eur(ej.sueldoMes, 0)} € de la quincena de diciembre, {eur(ej.importeVacaciones, 0)} € de vacaciones y {eur(ej.pagasPendientes, 0)} € de la paga de Navidad).</li>
+        <li><strong>Indemnización si el despido es improcedente:</strong> {eur(ej.indemnizacion, 0)} € ({eur(ej.diasIndemnizacion, 1)} días de sueldo por {ej.antiguedadTexto} de antigüedad).</li>
+        <li><strong>Si es un despido objetivo:</strong> {eur(ejObj.indemnizacion, 0)} €.</li>
+      </ul>
+      <p>Si te quedas sin trabajo, mira también <a href="/paro/calculadora-paro/">cuánto cobrarás de paro</a>.</p>
+
+      <h2>Preguntas frecuentes</h2>
+      {preguntas.map((p) => (<><h3>{p.q}</h3><p>{p.a}</p></>))}
+      <p class="muted small">Fuentes: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430" rel="noopener" target="_blank">Estatuto de los Trabajadores</a>, artículos 38 (vacaciones), 49.1.c (fin de contrato temporal), 51 y 53 (despido colectivo y objetivo), 56 (despido improcedente) y disposición transitoria 11.ª (contratos anteriores a 2012); artículo 7.e de la Ley del IRPF (exención de la indemnización). Resultado orientativo: tu convenio puede mejorar estas cantidades, y si el despido se recurre, la cifra final la fija la conciliación o el juzgado.</p>
+    </section>
+    <Siguenos />
+  </article>
+</Base>
+
+<script>
+  import { calcularFiniquito, type Motivo } from '../../lib/finiquito';
+  const form = document.getElementById('calc-fin') as HTMLFormElement;
+  const finInput = form.elements.namedItem('fin') as HTMLInputElement;
+  if (!finInput.value) finInput.value = new Date().toISOString().slice(0, 10);
+  const fmt = (n: number, d = 2) => n.toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' } as Intl.NumberFormatOptions);
+  const $ = (id: string) => document.getElementById(id)!;
+  function calcular() {
+    const d = new FormData(form);
+    const num = (k: string) => parseFloat(String(d.get(k) ?? '').replace(',', '.')) || 0;
+    const pagas = Number(d.get('pagas'));
+    const r = calcularFiniquito({
+      brutoAnual: num('bruto'), inicio: String(d.get('inicio')), fin: String(d.get('fin')),
+      motivo: String(d.get('motivo')) as Motivo, vacacionesDisfrutadas: num('vacas'),
+      vacacionesAnuales: num('vacAnuales') || 30, pagasProrrateadas: pagas === 0, numPagas: pagas || 2,
+    });
+    $('r-error').hidden = r.valido;
+    $('r-tabla').hidden = !r.valido;
+    if (!r.valido) { $('r-total').textContent = '—'; $('r-nota').hidden = true; return; }
+    $('r-total').textContent = fmt(r.total);
+    $('r-finiquito').textContent = `${fmt(r.finiquito)} €`;
+    $('r-mes-txt').textContent = `Sueldo del último mes (${r.diasMesFin} ${r.diasMesFin === 1 ? 'día' : 'días'})`;
+    $('r-mes').textContent = `${fmt(r.sueldoMes)} €`;
+    $('r-vac-txt').textContent = `Vacaciones no disfrutadas (${fmt(r.vacacionesPendientes, 1)} días)`;
+    $('r-vac').textContent = `${fmt(r.importeVacaciones)} €`;
+    $('r-pagas').textContent = pagas === 0 ? 'Ya incluida en cada nómina' : `${fmt(r.pagasPendientes)} €`;
+    $('r-ind').textContent = `${fmt(r.indemnizacion)} €`;
+    $('r-ant').textContent = r.antiguedadTexto;
+    $('r-dias').textContent = fmt(r.diasIndemnizacion, 1);
+    $('r-diario').textContent = `${fmt(r.salarioDiario)} €`;
+    const nota = $('r-nota');
+    const msgs: string[] = [];
+    if (r.topada) msgs.push('Se aplica el máximo legal de la indemnización.');
+    if (r.tramoAnterior2012 > 0) msgs.push(`El tiempo anterior al 12 de febrero de 2012 se paga a 45 días por año (${fmt(r.tramoAnterior2012, 1)} días).`);
+    if (r.vacacionesPendientes === 0) msgs.push('Has disfrutado todas las vacaciones generadas (o más): si te has pasado, la empresa puede descontarte los días de más.');
+    nota.hidden = msgs.length === 0;
+    nota.textContent = msgs.join(' ');
+  }
+  form.addEventListener('input', calcular);
+  form.addEventListener('change', calcular);
+  calcular();
+</script>
+
+<style>
+  .pagina { max-width: 900px; }
+  h1 { font-size: clamp(1.9rem, 4.6vw, 2.6rem); line-height: 1.15; margin: 4px 0 12px; }
+  .lead { font-size: 1.125rem; line-height: 1.55; margin: 0 0 24px; max-width: 720px; }
+  .calc { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; border-top: 2px solid var(--ink); padding-top: 24px; align-items: start; }
+  form { display: flex; flex-direction: column; gap: 18px; }
+  .campo { display: flex; flex-direction: column; gap: 6px; border: 0; margin: 0; padding: 0; }
+  .campo > span, legend { font-weight: 600; font-size: .9375rem; padding: 0; margin-bottom: 4px; }
+  .campo small { font-size: .8125rem; }
+  .u { position: relative; display: block; }
+  .u i { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-style: normal; color: var(--muted); }
+  input[type='number'], input[type='date'], select { font: 600 1.125rem var(--sans); padding: 10px 12px; border: 1px solid #b9c0c6; border-radius: 4px; width: 100%; color: var(--ink); background: var(--bg); font-variant-numeric: tabular-nums; }
+  input[type='number'] { font-size: 1.25rem; padding-right: 70px; }
+  select { font-size: 1rem; }
+  input:focus, select:focus { outline: 2px solid var(--brand); outline-offset: 0; }
+  .radio { display: flex; gap: 8px; align-items: center; font-size: .9375rem; padding: 4px 0; }
+  .radio input { accent-color: var(--brand); width: 18px; height: 18px; margin: 0; }
+  .res { background: var(--surface); border-radius: 4px; padding: 24px; }
+  .etq { font: 600 .875rem var(--sans); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0; }
+  .cifra { font-family: var(--serif); font-size: clamp(2.4rem, 6vw, 3rem); font-weight: 600; line-height: 1.1; margin: 6px 0 16px; color: var(--brand-dark); font-variant-numeric: tabular-nums; }
+  .cifra small { font: 400 1rem var(--sans); color: var(--muted); }
+  .aviso { font-size: .9375rem; margin: 0 0 12px; }
+  .desglose { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .desglose th, .desglose td { padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: .9375rem; }
+  .desglose th { text-align: left; font-weight: 400; }
+  .desglose td { text-align: right; padding-left: 12px; }
+  .desglose .grupo th, .desglose .grupo td { font-weight: 700; padding-top: 14px; }
+  .small { font-size: .8125rem; }
+  .prose { margin-top: 36px; }
+  .tabla-scroll { overflow-x: auto; }
+  .ref { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; display: table !important; }
+  .ref th, .ref td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); text-align: right; font-size: .9375rem; white-space: nowrap; }
+  .ref th:first-child { text-align: left; font-weight: 500; white-space: normal; }
+  .ref thead th { font-size: .8125rem; font-weight: 600; border-bottom: 1px solid var(--ink); white-space: normal; }
+  @media (max-width: 720px) {
+    .calc { grid-template-columns: 1fr; }
+    .res { padding: 20px 16px; }
+  }
+</style>
