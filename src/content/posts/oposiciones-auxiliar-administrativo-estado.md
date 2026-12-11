@@ -4,6 +4,7 @@ description: "La oferta de 2026 trae 1.450 plazas de Auxiliar Administrativo del
 date: 2026-10-19T14:50:00+02:00
 updated: 2026-11-13T20:00:00+01:00
 category: oposiciones
+noindex: true
 guia: true
 orden: 4
 tags: [oposiciones, auxiliar-administrativo, age, c2, 2026]

@@ -60,7 +60,8 @@ export default defineConfig({
   integrations: [sitemap({
     filter: (page) => {
       const ruta = new URL(page).pathname;
-      return !page.includes('/buscar/') && !page.includes('/hacienda/comisiones-fondos/') && !sinIndexar.has(ruta) && !sueldoSinIndexar(ruta);
+      // /gasolina/ retirada de Google en diciembre de 2026 (puesto 30-90 sin clics); sigue abierta para quien la visite
+      return !page.includes('/buscar/') && !page.includes('/gasolina/') && !page.includes('/hacienda/comisiones-fondos/') && !sinIndexar.has(ruta) && !sueldoSinIndexar(ruta);
     },
     serialize: (item) => {
       const ruta = new URL(item.url).pathname;
