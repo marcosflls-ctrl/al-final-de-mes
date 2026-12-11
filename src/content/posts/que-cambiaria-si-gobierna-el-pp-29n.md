@@ -2,7 +2,7 @@
 title: "Qué cambiaría en tu bolsillo si gobierna el PP tras el 29N"
 description: "IVA, IRPF, pensiones, vivienda, luz y autónomos: lo que dice el programa del PP para el 29N, «La Reconstrucción Nacional», y qué apoyos necesitaría."
 date: 2026-10-20T17:00:00+02:00
-updated: 2026-11-13T10:00:00+01:00
+updated: 2026-12-04T20:00:00+01:00
 category: hacienda
 guia: true
 orden: 3
@@ -39,6 +39,8 @@ sources:
   - name: "Infobae: así están los sondeos de las elecciones generales (20/10/2026)"
     url: "https://www.infobae.com/espana/2026/10/20/asi-estan-los-sondeos-de-las-elecciones-generales-de-espana-2026/"
 ---
+
+**Actualización (4 de diciembre):** el PP ganó las elecciones, pero necesita a Vox para gobernar. Lo que puede cambiar con los dos lo explicamos en [qué puede cambiar con el Gobierno de PP y Vox](/hacienda/que-cambiaria-con-un-gobierno-pp-vox-29n/).
 
 Esta guía reúne lo que el **Partido Popular** ha propuesto sobre los temas que más notan los hogares —impuestos, pensiones, vivienda, energía y trabajo— de cara a las elecciones generales del **29 de noviembre de 2026**. No es una predicción ni una recomendación de voto: recoge lo que el partido ha dicho, con su fecha, para que puedas comparar. Hay una guía igual para cada escenario de gobierno y una [comparativa de todos](/hacienda/que-cambia-en-tu-bolsillo-segun-quien-gobierne-29n/).
 
