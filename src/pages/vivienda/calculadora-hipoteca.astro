@@ -1,0 +1,176 @@
+---
+import Base from '../../layouts/Base.astro';
+import Siguenos from '../../components/Siguenos.astro';
+import Compartir from '../../components/Compartir.astro';
+import { SITE } from '../../config';
+import { calcularHipoteca, FINANCIACION_MAX, ESFUERZO_RECOMENDADO } from '../../lib/hipoteca';
+import { datosEuribor, pct, diaMes } from '../../lib/euribor';
+
+const titulo = 'Calculadora de hipoteca 2026: cuota mensual, ahorros y cuánto te prestan';
+const descripcion = 'Calcula la cuota de tu hipoteca, cuánto pagarás de intereses, cuántos ahorros necesitas para la entrada y los gastos y qué casa te puedes permitir con tu sueldo.';
+const url = `${SITE.url}/vivienda/calculadora-hipoteca/`;
+const eur = (n: number, dec = 0) => n.toLocaleString('es-ES', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: 'always' } as any);
+const eb = datosEuribor();
+const euribor = eb?.valor ?? 3;
+const ej = calcularHipoteca({ precio: 250000, ahorro: 75000, anios: 30, tipo: 3, gastosPct: 10, ingresosNetos: 3000 });
+
+const preguntas = [
+  { q: '¿Cuánto dinero necesito ahorrado para comprar una casa?', a: `Lo normal es que el banco financie como mucho el ${FINANCIACION_MAX * 100} % del valor de la vivienda, así que necesitas el ${100 - FINANCIACION_MAX * 100} % de entrada más los gastos de compra, que suelen sumar alrededor de un 10 % del precio. Para un piso de 250.000 €, unos 75.000 € en total.` },
+  { q: '¿Cuánto me presta el banco según mi sueldo?', a: `Los bancos miran que la cuota no se coma más del 30-35 % de los ingresos netos de los titulares. Con 3.000 € netos al mes entre los dos, a 30 años y al 3 %, la cuota máxima rondaría los ${eur(3000 * ESFUERZO_RECOMENDADO)} € y el préstamo, unos ${eur(Math.round((ej.prestamoMaximo ?? 0) / 1000) * 1000)} €.` },
+  { q: '¿Qué gastos tiene comprar una vivienda?', a: 'El impuesto de la compra es el más importante: en vivienda usada, el ITP, entre el 6 % y el 10 % según la comunidad; en obra nueva, el 10 % de IVA más el impuesto de actos jurídicos documentados. A eso se suman notaría, registro, gestoría y la tasación. Los gastos de la hipoteca en sí (notaría, registro, gestoría e impuesto) los paga el banco desde 2019.' },
+  { q: '¿Hipoteca fija o variable?', a: `En la fija pagas siempre la misma cuota; en la variable, la cuota cambia en cada revisión según el euríbor, que hoy está en el ${pct(euribor)} %. La variable suele empezar más barata, pero si el euríbor sube, tu cuota también. Puedes ver cómo se mueve en la página del <a href="/vivienda/euribor-hoy/">euríbor de hoy</a>.` },
+];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Vivienda', item: `${SITE.url}/vivienda/` },
+      { '@type': 'ListItem', position: 3, name: 'Calculadora de hipoteca', item: url },
+    ],
+  },
+  { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Calculadora de hipoteca', url, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: 'es-ES', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: preguntas.map((p) => ({ '@type': 'Question', name: p.q, acceptedAnswer: { '@type': 'Answer', text: p.a.replace(/<[^>]+>/g, '') } })) },
+];
+---
+<Base title={titulo} description={descripcion} jsonLd={jsonLd}>
+  <nav class="breadcrumbs"><a href="/">Inicio</a> › <a href="/vivienda/">Vivienda</a></nav>
+  <article class="pagina">
+    <h1>Calculadora de hipoteca</h1>
+    <p class="lead">Pon el precio de la casa, lo que tienes ahorrado y el tipo de interés, y te decimos cuánto pagarás cada mes, cuánto se lleva el banco en intereses y si te llegan los ahorros. Si añades tus ingresos, también qué casa te puedes permitir.</p>
+
+    <div class="calc">
+      <form id="calc-hip" novalidate data-euribor={euribor}>
+        <label class="campo"><span>Precio de la vivienda</span><span class="u"><input name="precio" type="number" inputmode="decimal" min="0" step="5000" value="250000" /><i>€</i></span></label>
+        <label class="campo"><span>Ahorros que vas a poner</span><span class="u"><input name="ahorro" type="number" inputmode="decimal" min="0" step="1000" value="75000" /><i>€</i></span><small class="muted">Para la entrada y los gastos de la compra.</small></label>
+        <label class="campo"><span>Plazo</span><span class="u"><input name="anios" type="number" inputmode="numeric" min="5" max="40" step="1" value="30" /><i>años</i></span></label>
+        <fieldset class="campo">
+          <legend>Tipo de interés</legend>
+          <label class="radio"><input type="radio" name="modo" value="fijo" checked /> Fijo</label>
+          <label class="radio"><input type="radio" name="modo" value="variable" /> Variable (euríbor + diferencial)</label>
+        </fieldset>
+        <label class="campo" id="c-fijo"><span>Interés fijo (TIN)</span><span class="u"><input name="tipo" type="number" inputmode="decimal" min="0" max="15" step="0.05" value="3" /><i>%</i></span><small class="muted">Pon el de la oferta de tu banco.</small></label>
+        <label class="campo" id="c-dif" hidden><span>Diferencial sobre el euríbor</span><span class="u"><input name="dif" type="number" inputmode="decimal" min="0" max="5" step="0.05" value="0.75" /><i>%</i></span><small class="muted">Euríbor a 12 meses{eb ? ` del ${diaMes(eb.fecha)}` : ''}: {pct(euribor)} %. El primer año suele ir a un tipo fijo distinto.</small></label>
+        <label class="campo"><span>Gastos de compra</span><span class="u"><input name="gastos" type="number" inputmode="decimal" min="0" max="20" step="0.5" value="10" /><i>% del precio</i></span><small class="muted">Impuesto (ITP del 6 al 10 % según la comunidad, o IVA en obra nueva), notaría, registro y gestoría.</small></label>
+        <label class="campo"><span>Ingresos netos al mes (opcional)</span><span class="u"><input name="ingresos" type="number" inputmode="decimal" min="0" step="100" value="3000" /><i>€</i></span><small class="muted">De todos los que firmáis la hipoteca.</small></label>
+      </form>
+      <section class="res" aria-live="polite">
+        <h2 class="etq">Cuota mensual</h2>
+        <p class="cifra"><span id="h-cuota">—</span> € <small>al mes</small></p>
+        <p id="h-aviso" class="aviso" hidden></p>
+        <table class="desglose">
+          <tbody>
+            <tr><th scope="row">Préstamo</th><td id="h-prestamo">—</td></tr>
+            <tr><th scope="row">Financiación</th><td id="h-fin">—</td></tr>
+            <tr><th scope="row">Entrada</th><td id="h-entrada">—</td></tr>
+            <tr><th scope="row">Gastos de compra</th><td id="h-gastos">—</td></tr>
+            <tr><th scope="row">Total de intereses</th><td id="h-int">—</td></tr>
+            <tr><th scope="row">Total pagado al banco</th><td id="h-total">—</td></tr>
+            <tr><th scope="row">El primer año, intereses / capital</th><td id="h-anio1">—</td></tr>
+            <tr id="h-esf-fila"><th scope="row">Esfuerzo (cuota / ingresos)</th><td id="h-esf">—</td></tr>
+            <tr id="h-max-fila"><th scope="row">Casa que te puedes permitir</th><td id="h-max">—</td></tr>
+          </tbody>
+        </table>
+        <p class="muted small">La «casa que te puedes permitir» supone una cuota del {ESFUERZO_RECOMENDADO * 100} % de tus ingresos y un préstamo de como mucho el {FINANCIACION_MAX * 100} % del precio, con tus ahorros y los gastos indicados.</p>
+      </section>
+    </div>
+
+    <Compartir title={titulo} url={url} />
+
+    <section class="prose">
+      <h2>Cómo funciona una hipoteca</h2>
+      <p>Casi todas las hipotecas en España usan el <strong>sistema francés</strong>: pagas la misma cuota cada mes (en la variable, hasta la siguiente revisión), pero al principio la mayor parte son intereses y al final casi todo es capital. Por eso, en el ejemplo de abajo, el primer año pagas {eur(ej.primerAnio.intereses)} € de intereses y solo amortizas {eur(ej.primerAnio.capital)} € de deuda.</p>
+      <p>Antes de firmar, el banco comprobará dos cosas:</p>
+      <ul>
+        <li><strong>Que pones al menos el {100 - FINANCIACION_MAX * 100} %</strong> del valor de la casa, más los gastos. Algunos bancos financian más a jóvenes o con avales públicos, pero no es lo habitual.</li>
+        <li><strong>Que la cuota no pasa del 30-35 %</strong> de vuestros ingresos netos. Por encima de eso, es difícil que la aprueben.</li>
+      </ul>
+
+      <h2>Un ejemplo</h2>
+      <p>Una casa de 250.000 €, con 75.000 € ahorrados, a 30 años y al 3 % fijo. De los ahorros, {eur(ej.gastos)} € se van en gastos de compra (un 10 %) y {eur(ej.entrada)} € a la entrada, así que pides {eur(ej.prestamo)} € al banco ({eur(ej.financiacion * 100)} % del precio). La cuota es de {eur(ej.cuota, 2)} € al mes y en 30 años pagarás {eur(ej.totalIntereses)} € de intereses. Con 3.000 € netos al mes, la cuota supone el {eur((ej.esfuerzo ?? 0) * 100)} % de tus ingresos.</p>
+      <p>¿Te compensa más alquilar e invertir la diferencia? Compruébalo en <a href="/vivienda/comprar-o-alquilar/">comprar o alquilar</a>. Si ya tienes hipoteca variable, mira <a href="/vivienda/euribor-hoy/">cuánto cambia tu cuota con el euríbor de hoy</a>.</p>
+
+      <h2>Preguntas frecuentes</h2>
+      {preguntas.map((p) => (<><h3>{p.q}</h3><p set:html={p.a} /></>))}
+      <p class="muted small">Fuentes: euríbor a 12 meses del Banco de España; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814" rel="noopener" target="_blank">Ley 5/2019 de contratos de crédito inmobiliario</a> (reparto de los gastos de la hipoteca). Resultado orientativo: la cuota exacta y lo que te prestan dependen de la oferta de cada banco, de la tasación y de tus circunstancias.</p>
+    </section>
+    <Siguenos />
+  </article>
+</Base>
+
+<script>
+  import { calcularHipoteca } from '../../lib/hipoteca';
+  const form = document.getElementById('calc-hip') as HTMLFormElement;
+  const euribor = parseFloat(form.dataset.euribor || '3');
+  const fmt = (n: number, d = 2) => n.toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' } as Intl.NumberFormatOptions);
+  const $ = (id: string) => document.getElementById(id)!;
+  function calcular() {
+    const d = new FormData(form);
+    const num = (k: string) => parseFloat(String(d.get(k) ?? '').replace(',', '.')) || 0;
+    const variable = d.get('modo') === 'variable';
+    $('c-fijo').hidden = variable;
+    $('c-dif').hidden = !variable;
+    const tipo = variable ? euribor + num('dif') : num('tipo');
+    const r = calcularHipoteca({ precio: num('precio'), ahorro: num('ahorro'), anios: num('anios') || 30, tipo, gastosPct: num('gastos'), ingresosNetos: num('ingresos') });
+    $('h-cuota').textContent = fmt(r.cuota);
+    $('h-prestamo').textContent = `${fmt(r.prestamo, 0)} €` + (variable ? ` al ${fmt(tipo)} %` : '');
+    $('h-fin').textContent = `${fmt(r.financiacion * 100, 1)} % del precio`;
+    $('h-entrada').textContent = `${fmt(r.entrada, 0)} €`;
+    $('h-gastos').textContent = `${fmt(r.gastos, 0)} €`;
+    $('h-int').textContent = `${fmt(r.totalIntereses, 0)} €`;
+    $('h-total').textContent = `${fmt(r.totalPagado, 0)} €`;
+    $('h-anio1').textContent = `${fmt(r.primerAnio.intereses, 0)} € / ${fmt(r.primerAnio.capital, 0)} €`;
+    $('h-esf-fila').hidden = r.esfuerzo === null;
+    $('h-max-fila').hidden = r.precioMaximo === null;
+    if (r.esfuerzo !== null) $('h-esf').textContent = `${fmt(r.esfuerzo * 100, 0)} %`;
+    if (r.precioMaximo !== null) $('h-max').textContent = `hasta ${fmt(Math.floor(r.precioMaximo / 1000) * 1000, 0)} €`;
+    const avisos: string[] = [];
+    if (r.faltaAhorro > 0) avisos.push(`Te faltan unos ${fmt(r.faltaAhorro, 0)} € de ahorros: el banco suele financiar como mucho el 80 % y los gastos se pagan aparte.`);
+    if (r.esfuerzo !== null && r.esfuerzo > 0.35) avisos.push('La cuota pasa del 35 % de tus ingresos: es difícil que el banco la apruebe.');
+    $('h-aviso').hidden = avisos.length === 0;
+    $('h-aviso').textContent = avisos.join(' ');
+  }
+  form.addEventListener('input', calcular);
+  form.addEventListener('change', calcular);
+  calcular();
+</script>
+
+<style>
+  .pagina { max-width: 900px; }
+  h1 { font-size: clamp(1.9rem, 4.6vw, 2.6rem); line-height: 1.15; margin: 4px 0 12px; }
+  .lead { font-size: 1.125rem; line-height: 1.55; margin: 0 0 24px; max-width: 720px; }
+  .calc { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; border-top: 2px solid var(--ink); padding-top: 24px; align-items: start; }
+  form { display: flex; flex-direction: column; gap: 18px; }
+  .campo { display: flex; flex-direction: column; gap: 6px; border: 0; margin: 0; padding: 0; }
+  .campo > span, legend { font-weight: 600; font-size: .9375rem; padding: 0; margin-bottom: 4px; }
+  .campo small { font-size: .8125rem; }
+  .u { position: relative; display: block; }
+  .u i { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-style: normal; color: var(--muted); }
+  input[type='number'], input[type='date'], select { font: 600 1.125rem var(--sans); padding: 10px 12px; border: 1px solid #b9c0c6; border-radius: 4px; width: 100%; color: var(--ink); background: var(--bg); font-variant-numeric: tabular-nums; }
+  input[type='number'] { font-size: 1.25rem; padding-right: 70px; }
+  select { font-size: 1rem; }
+  input:focus, select:focus { outline: 2px solid var(--brand); outline-offset: 0; }
+  .radio { display: flex; gap: 8px; align-items: center; font-size: .9375rem; padding: 4px 0; }
+  .radio input { accent-color: var(--brand); width: 18px; height: 18px; margin: 0; }
+  .res { background: var(--surface); border-radius: 4px; padding: 24px; }
+  .etq { font: 600 .875rem var(--sans); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0; }
+  .cifra { font-family: var(--serif); font-size: clamp(2.4rem, 6vw, 3rem); font-weight: 600; line-height: 1.1; margin: 6px 0 16px; color: var(--brand-dark); font-variant-numeric: tabular-nums; }
+  .cifra small { font: 400 1rem var(--sans); color: var(--muted); }
+  .aviso { font-size: .9375rem; margin: 0 0 12px; }
+  .desglose { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .desglose th, .desglose td { padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: .9375rem; }
+  .desglose th { text-align: left; font-weight: 400; }
+  .desglose td { text-align: right; padding-left: 12px; }
+  .desglose .grupo th, .desglose .grupo td { font-weight: 700; padding-top: 14px; }
+  .small { font-size: .8125rem; }
+  .prose { margin-top: 36px; }
+  .tabla-scroll { overflow-x: auto; }
+  .ref { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; display: table !important; }
+  .ref th, .ref td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); text-align: right; font-size: .9375rem; white-space: nowrap; }
+  .ref th:first-child { text-align: left; font-weight: 500; white-space: normal; }
+  .ref thead th { font-size: .8125rem; font-weight: 600; border-bottom: 1px solid var(--ink); white-space: normal; }
+  @media (max-width: 720px) {
+    .calc { grid-template-columns: 1fr; }
+    .res { padding: 20px 16px; }
+  }
+</style>
