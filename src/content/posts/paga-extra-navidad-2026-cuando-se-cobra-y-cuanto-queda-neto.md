@@ -78,7 +78,7 @@ Cobras la parte proporcional. La paga de Navidad suele devengarse a lo largo del
 
 ### ¿Y si me voy de la empresa antes de diciembre?
 
-La parte de la paga extra que has generado hasta tu salida se te paga en el finiquito.
+La parte de la paga extra que has generado hasta tu salida se te paga en el finiquito. Puedes calcular cuánto te toca con la [calculadora de finiquito](/paro/calculadora-finiquito/).
 
 ## Lo que queda por saber
 
