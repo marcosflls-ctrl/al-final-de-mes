@@ -59,4 +59,4 @@ El mercado ya refleja este movimiento. De enero a septiembre de 2026, las hipote
 
 ## Qué queda por ver
 
-La pregunta de hasta dónde llegará el euríbor sigue abierta. La fuente no da ninguna previsión. Si estás pensando en la compra y no solo en cambiar la hipoteca, nuestra guía [comprar o alquilar](/vivienda/comprar-o-alquilar/) te ayuda a comparar costes.
+La pregunta de hasta dónde llegará el euríbor sigue abierta. La fuente no da ninguna previsión. Si estás pensando en la compra y no solo en cambiar la hipoteca, la [calculadora de hipoteca](/vivienda/calculadora-hipoteca/) te dice qué cuota pagarías a tipo fijo o variable y cuántos ahorros necesitas, y nuestra guía [comprar o alquilar](/vivienda/comprar-o-alquilar/) te ayuda a comparar costes.
