@@ -1,0 +1,271 @@
+---
+import Base from '../../layouts/Base.astro';
+import Siguenos from '../../components/Siguenos.astro';
+import Compartir from '../../components/Compartir.astro';
+import { SITE } from '../../config';
+import { RESULTADOS, SORTEO } from '../../data/loteria-navidad-2026';
+import { PREMIOS, neto, EXENTO_DECIMO } from '../../lib/loteria';
+
+const titulo = 'Comprobar Lotería de Navidad 2026: cuánto te toca y cuánto se queda Hacienda';
+const descripcion = 'Escribe tu número y lo que juegas y te decimos qué premio tiene, cuánto se queda Hacienda y cuánto cobras limpio. Sorteo del 22 de diciembre de 2026.';
+const url = `${SITE.url}/hacienda/comprobar-loteria-navidad/`;
+
+const eur = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 2, useGrouping: 'always' } as any);
+const r = RESULTADOS;
+const hayResultados = r.estado !== 'pendiente';
+
+const tabla: [string, number, string][] = [
+  ['Primero (el Gordo)', PREMIOS.primero, '1 número'],
+  ['Segundo', PREMIOS.segundo, '1 número'],
+  ['Tercero', PREMIOS.tercero, '1 número'],
+  ['Cuarto', PREMIOS.cuarto, '2 números'],
+  ['Quinto', PREMIOS.quinto, '8 números'],
+  ['Aproximaciones al Gordo', PREMIOS.aproxPrimero, 'el número anterior y el posterior'],
+  ['Aproximaciones al segundo', PREMIOS.aproxSegundo, 'el número anterior y el posterior'],
+  ['Aproximaciones al tercero', PREMIOS.aproxTercero, 'el número anterior y el posterior'],
+  ['Pedrea', PREMIOS.pedrea, '1.794 números'],
+  ['Centenas', PREMIOS.centena, 'los otros 99 números de la centena del 1.º, 2.º, 3.º y de los dos 4.º'],
+  ['Dos últimas cifras', PREMIOS.terminacion, 'los que acaban igual que el 1.º, el 2.º o el 3.º'],
+  ['Reintegro', PREMIOS.reintegro, 'los que acaban en la misma cifra que el Gordo'],
+];
+
+const preguntas = [
+  {
+    q: '¿Cuánto se queda Hacienda del Gordo de Navidad?',
+    a: `De un décimo del Gordo (400.000 €), Hacienda se queda 72.000 €: los primeros ${eur(EXENTO_DECIMO)} € no pagan y del resto se paga el 20 %. Te quedan 328.000 €.`,
+  },
+  {
+    q: '¿Cuánto me queda si juego una participación de 5 euros?',
+    a: 'Cobras la parte proporcional del premio y también de la exención. Con 5 € del Gordo, el premio es de 100.000 €; están exentos 10.000 € y del resto (90.000 €) pagas el 20 %: 18.000 €. Te quedan 82.000 €.',
+  },
+  {
+    q: '¿Hay que declarar el premio en la renta?',
+    a: 'No. El impuesto se descuenta al cobrar: el banco o la administración retiene el 20 % de lo que supera la parte exenta y se lo paga a Hacienda. Lo que sí declararás son los intereses o ganancias que te dé ese dinero después.',
+  },
+  {
+    q: '¿Dónde se cobran los premios?',
+    a: 'Los premios de hasta 2.000 € por décimo se cobran en cualquier administración de lotería. Los mayores, en los bancos que colaboran con Loterías y Apuestas del Estado, con el DNI y el décimo original.',
+  },
+  {
+    q: '¿Hasta cuándo puedo cobrar?',
+    a: `Tienes tres meses contados desde el día siguiente al sorteo: hasta el ${SORTEO.caducidad}. Después, el premio caduca.`,
+  },
+  {
+    q: '¿Puede un número tener varios premios a la vez?',
+    a: 'Sí, y se suman. Por ejemplo, el número anterior al Gordo cobra la aproximación (2.000 €) y la centena (100 €): 2.100 € por décimo. Un número que acaba en las mismas dos cifras que el Gordo cobra esos 100 € más el reintegro de 20 €.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Hacienda', item: `${SITE.url}/hacienda/` },
+      { '@type': 'ListItem', position: 3, name: 'Comprobar Lotería de Navidad', item: url },
+    ],
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Comprobador de la Lotería de Navidad 2026', url,
+    applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: 'es-ES',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: preguntas.map((p) => ({ '@type': 'Question', name: p.q, acceptedAnswer: { '@type': 'Answer', text: p.a } })),
+  },
+];
+const horaActualizado = r.actualizado ? new Date(r.actualizado).toLocaleString('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : null;
+---
+<Base title={titulo} description={descripcion} jsonLd={jsonLd}>
+  <nav class="breadcrumbs"><a href="/">Inicio</a> › <a href="/hacienda/">Hacienda</a></nav>
+  <article class="calc-pagina">
+    <h1>Comprobar la Lotería de Navidad 2026</h1>
+    <p class="lead">Escribe tu número y lo que juegas en él. Te decimos qué premio tiene, cuánto se queda Hacienda y cuánto cobras limpio. El sorteo es el <strong>{SORTEO.fechaTexto}</strong>.</p>
+
+    <div class={`estado estado-${r.estado}`} role="status">
+      {r.estado === 'pendiente' && <p><strong>El sorteo aún no se ha celebrado.</strong> El 22 de diciembre iremos cargando los premios principales a medida que salgan. Mientras, puedes ver abajo cuánto te quedaría con cada premio.</p>}
+      {r.estado === 'en-curso' && <p><strong>Sorteo en marcha.</strong> Todavía faltan premios por salir{horaActualizado && <> (actualizado: {horaActualizado})</>}.</p>}
+      {r.estado === 'final' && <p><strong>Sorteo terminado.</strong> Resultados comprobados{horaActualizado && <> el {horaActualizado}</>}.</p>}
+    </div>
+
+    <div class="calc">
+      <form id="calc-loteria" class="formulario" novalidate>
+        <label class="campo campo-grande" hidden={!hayResultados}>
+          <span>Tu número</span>
+          <input id="numero" name="numero" type="text" inputmode="numeric" autocomplete="off" maxlength="5" placeholder="00000" />
+          <small class="muted">Las cinco cifras del décimo o la participación.</small>
+        </label>
+        <label class="campo campo-grande">
+          <span>Lo que juegas en ese número</span>
+          <span class="con-unidad"><input id="jugado" name="jugado" type="text" inputmode="decimal" autocomplete="off" value="20" /><span class="unidad">€</span></span>
+          <small class="muted">Un décimo entero son 20 €. En una participación, mira «juega X euros» (sin el recargo o donativo).</small>
+        </label>
+        <label class="campo" id="campo-premio" hidden={hayResultados}>
+          <span>Si te tocara…</span>
+          <select id="premio" name="premio">
+            {tabla.map(([nombre, importe]) => <option value={importe}>{nombre}: {eur(importe)} € el décimo</option>)}
+          </select>
+        </label>
+      </form>
+      <section class="resultado" aria-live="polite" aria-labelledby="res-titulo">
+        <h2 id="res-titulo" class="res-etiqueta">Cobras limpio</h2>
+        <p class="res-cifra"><span id="r-neto">—</span> €</p>
+        <p class="res-sub" id="r-premios"></p>
+        <table class="desglose">
+          <tbody>
+            <tr><th scope="row">Premio</th><td id="r-bruto">—</td></tr>
+            <tr><th scope="row">Parte exenta</th><td id="r-exento">—</td></tr>
+            <tr><th scope="row">Impuesto (20 % del resto)</th><td id="r-impuesto">—</td></tr>
+            <tr class="total"><th scope="row">Te quedas</th><td id="r-neto2">—</td></tr>
+          </tbody>
+        </table>
+        <p class="aviso" id="r-aviso" hidden></p>
+      </section>
+    </div>
+    <p class="muted small nota">Resultado orientativo. Confirma siempre tu número en la <a href="https://www.loteriasyapuestas.es/es/resultados/loteria-nacional" rel="nofollow noopener" target="_blank">web oficial de Loterías y Apuestas del Estado</a> o en una administración antes de dar el premio por seguro.</p>
+    <Compartir title={titulo} url={url} />
+
+    {hayResultados && (
+      <section class="prose">
+        <h2>Números premiados</h2>
+        <ul class="premiados">
+          <li><strong>Gordo:</strong> {r.gordo ?? 'pendiente'}</li>
+          <li><strong>Segundo:</strong> {r.segundo ?? 'pendiente'}</li>
+          <li><strong>Tercero:</strong> {r.tercero ?? 'pendiente'}</li>
+          <li><strong>Cuartos:</strong> {r.cuartos.length ? r.cuartos.join(', ') : 'pendientes'}{r.cuartos.length === 1 && ' (falta uno)'}</li>
+          <li><strong>Quintos:</strong> {r.quintos.length ? r.quintos.join(', ') : 'pendientes'}{r.quintos.length > 0 && r.quintos.length < 8 && ` (faltan ${8 - r.quintos.length})`}</li>
+        </ul>
+      </section>
+    )}
+
+    <section class="prose">
+      <h2>Cuánto paga cada premio y cuánto te queda</h2>
+      <p>Importes por décimo de 20 €. Los primeros {eur(EXENTO_DECIMO)} € de cada décimo no pagan impuesto; del resto, Hacienda se queda el 20 %, que se descuenta al cobrar.</p>
+      <div class="tabla-scroll">
+        <table class="referencia">
+          <thead><tr><th scope="col">Premio</th><th scope="col">Por décimo</th><th scope="col">Impuesto</th><th scope="col">Te quedas</th><th scope="col">Quién lo cobra</th></tr></thead>
+          <tbody>
+            {tabla.map(([nombre, importe, quien]) => { const c = neto(importe); return (
+              <tr><th scope="row">{nombre}</th><td>{eur(importe)} €</td><td>{eur(c.impuesto)} €</td><td><strong>{eur(c.neto)} €</strong></td><td class="quien">{quien}</td></tr>
+            ); })}
+          </tbody>
+        </table>
+      </div>
+      <p>Un mismo número puede tener varios premios y se suman: el número anterior al Gordo cobra la aproximación (2.000 €) y la centena (100 €). Tienes todos los detalles en la guía de <a href="/hacienda/loteria-navidad-2026-premios-y-cuanto-se-queda-hacienda/">premios de la Lotería de Navidad y cuánto se queda Hacienda</a>.</p>
+
+      <h2>Cómo cobrar el premio</h2>
+      <ol>
+        <li><strong>Hasta 2.000 € por décimo:</strong> en cualquier administración de lotería, al momento.</li>
+        <li><strong>Más de 2.000 €:</strong> en una de las entidades colaboradoras de Loterías y Apuestas del Estado. Lleva el décimo original y tu DNI; el banco te ingresa el premio ya descontado el impuesto.</li>
+        <li><strong>Décimo compartido:</strong> si cobráis entre varios, decidlo al cobrar para que cada uno figure con su parte. Así cada uno tiene su propia parte exenta y Hacienda no lo trata como una donación.</li>
+        <li><strong>Plazo:</strong> tres meses, hasta el {SORTEO.caducidad}. Guarda el décimo sin doblar ni mojar: sin él no se puede cobrar.</li>
+      </ol>
+
+      <h2>Preguntas frecuentes</h2>
+      {preguntas.map((p) => (<><h3>{p.q}</h3><p>{p.a}</p></>))}
+
+      <h2>Fuentes</h2>
+      <ul class="fuentes">
+        <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" rel="nofollow noopener" target="_blank">BOE: Ley 35/2006 del IRPF, disposición adicional trigésima tercera (gravamen especial sobre premios de loterías)</a></li>
+        <li><a href="https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/gravamen-especial-sobre-premios-loterias-apuestas.html" rel="nofollow noopener" target="_blank">Agencia Tributaria: gravamen especial sobre premios de loterías</a></li>
+        <li><a href="https://www.loteriasyapuestas.es/" rel="nofollow noopener" target="_blank">Loterías y Apuestas del Estado: programa de premios y resultados</a></li>
+      </ul>
+    </section>
+    <Siguenos />
+  </article>
+</Base>
+
+<script define:vars={{ R: RESULTADOS }}>
+  window.__LOTERIA__ = R;
+</script>
+<script>
+  import { premiosDe, neto } from '../../lib/loteria';
+  const R = (window as any).__LOTERIA__;
+  const $ = (id: string) => document.getElementById(id)!;
+  const fmt = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 2, useGrouping: 'always' } as any);
+  const leerNumero = (s: string) => { const v = parseFloat(s.replace(/\./g, '').replace(',', '.')); return isFinite(v) ? v : 0; };
+  const hay = R.estado !== 'pendiente';
+  const pedidoNum = new URLSearchParams(location.search).get('n');
+  if (hay && pedidoNum) ($('numero') as HTMLInputElement).value = pedidoNum.replace(/\D/g, '').slice(0, 5);
+
+  function pintar(premio: number, jugado: number, texto: string, aviso = '') {
+    const c = neto(premio, jugado);
+    $('r-neto').textContent = fmt(c.neto);
+    $('r-neto2').textContent = `${fmt(c.neto)} €`;
+    $('r-bruto').textContent = `${fmt(c.bruto)} €`;
+    $('r-exento').textContent = `${fmt(Math.min(c.exento, c.bruto))} €`;
+    $('r-impuesto').textContent = `− ${fmt(c.impuesto)} €`;
+    $('r-premios').textContent = texto;
+    const a = $('r-aviso'); a.hidden = !aviso; a.textContent = aviso;
+  }
+  function actualizar() {
+    const jugado = leerNumero(($('jugado') as HTMLInputElement).value) || 20;
+    if (!hay) {
+      const sel = $('premio') as HTMLSelectElement;
+      pintar(parseFloat(sel.value), jugado, `Con ${fmt(jugado)} € jugados en ese premio.`);
+      return;
+    }
+    const raw = ($('numero') as HTMLInputElement).value.replace(/\D/g, '');
+    if (raw.length !== 5) { pintar(0, jugado, 'Escribe las cinco cifras de tu número.'); $('r-neto').textContent = '—'; return; }
+    const lineas = premiosDe(raw, R);
+    const total = lineas.reduce((s: number, l: any) => s + l.importe, 0);
+    const pendientes = R.estado === 'en-curso' ? ' Aún faltan premios por salir: vuelve a mirarlo al terminar el sorteo.' : '';
+    const sinPedrea = R.pedrea.length === 0 ? ' La pedrea (100 € el décimo, 1.794 números) no está cargada aquí: compruébala en la lista oficial.' : '';
+    if (!lineas.length) pintar(0, jugado, `El ${raw} no tiene premio con los resultados que hay.`, (pendientes + sinPedrea).trim());
+    else pintar(total, jugado, lineas.map((l: any) => `${l.concepto}: ${fmt(l.importe)} € el décimo`).join(' · '), (pendientes + (total < 100 ? sinPedrea : '')).trim());
+  }
+  const form = $('calc-loteria');
+  form.addEventListener('input', actualizar);
+  form.addEventListener('change', actualizar);
+  form.addEventListener('submit', (ev) => ev.preventDefault());
+  actualizar();
+</script>
+
+<style>
+  .calc-pagina { max-width: 960px; }
+  h1 { font-size: clamp(1.9rem, 4.6vw, 2.6rem); line-height: 1.15; margin: 4px 0 12px; }
+  .lead { font-size: 1.125rem; line-height: 1.55; margin: 0 0 20px; max-width: 720px; }
+  .estado { border-left: 3px solid var(--brand); background: var(--surface); padding: 10px 14px; margin: 0 0 24px; max-width: 720px; }
+  .estado p { margin: 0; }
+  .estado-final { border-left-color: var(--ink); }
+  .calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; border-top: 2px solid var(--ink); padding-top: 24px; }
+  .formulario { display: flex; flex-direction: column; gap: 18px; }
+  .campo { display: flex; flex-direction: column; gap: 6px; border: 0; padding: 0; margin: 0; min-width: 0; }
+  .campo > span { font-weight: 600; font-size: .9375rem; }
+  .campo small { font-size: .8125rem; }
+  .campo[hidden] { display: none; }
+  .calc input, .calc select { font: 400 1rem var(--sans); color: var(--ink); background: var(--bg); border: 1px solid #b9c0c6; border-radius: 4px; padding: 10px 12px; width: 100%; min-width: 0; }
+  .calc input:disabled { background: var(--surface); color: var(--muted); }
+  .calc input:focus, .calc select:focus { outline: 2px solid var(--brand); outline-offset: 0; border-color: var(--brand); }
+  .con-unidad { position: relative; display: block; }
+  .campo-grande input { font-size: 1.375rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .con-unidad input { padding-right: 40px; }
+  .unidad { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  .resultado { background: var(--surface); border-radius: 4px; padding: 24px; position: sticky; top: 16px; }
+  .res-etiqueta { font: 600 .875rem var(--sans); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0; }
+  .res-cifra { font-family: var(--serif); font-size: clamp(2.4rem, 6vw, 3.2rem); font-weight: 600; line-height: 1.1; margin: 6px 0 8px; font-variant-numeric: tabular-nums; color: var(--brand-dark); }
+  .res-sub { margin: 0 0 18px; font-size: .9375rem; }
+  .desglose { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .desglose th, .desglose td { padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: .9375rem; }
+  .desglose th { text-align: left; font-weight: 400; }
+  .desglose td { text-align: right; white-space: nowrap; padding-left: 12px; }
+  .desglose .total th, .desglose .total td { font-weight: 600; border-bottom: 0; border-top: 1px solid var(--ink); }
+  .aviso { margin: 14px 0 0; padding: 10px 12px; border-left: 3px solid var(--mid); background: var(--bg); font-size: .875rem; }
+  .nota { margin: 18px 0 8px; max-width: 760px; }
+  .small { font-size: .8125rem; }
+  .prose { margin-top: 40px; }
+  .premiados { font-variant-numeric: tabular-nums; }
+  .tabla-scroll { overflow-x: auto; }
+  .referencia { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; display: table !important; }
+  .referencia th, .referencia td { padding: 8px 14px 8px 0; border-bottom: 1px solid var(--rule); text-align: right; font-size: .9375rem; white-space: nowrap; }
+  .referencia th:first-child, .referencia td.quien { text-align: left; }
+  .referencia td.quien { white-space: normal; color: var(--muted); font-size: .875rem; min-width: 14em; }
+  .referencia thead th { font-size: .8125rem; font-weight: 600; border-bottom: 1px solid var(--ink); white-space: normal; vertical-align: bottom; text-align: right; }
+  .referencia thead th:first-child, .referencia thead th:last-child { text-align: left; }
+  .referencia tbody th { font-weight: 600; }
+  @media (max-width: 760px) {
+    .calc { grid-template-columns: 1fr; gap: 24px; }
+    .resultado { position: static; padding: 20px 16px; }
+  }
+</style>

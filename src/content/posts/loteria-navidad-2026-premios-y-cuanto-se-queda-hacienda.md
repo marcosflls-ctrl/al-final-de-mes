@@ -21,7 +21,7 @@ imageCredit: "Barcex / Wikimedia Commons (CC BY-SA 3.0)"
 imageCreditUrl: "https://commons.wikimedia.org/wiki/File:Madrid_-_Do%C3%B1a_Manolita_-_141203_121852.jpg"
 ---
 
-El Sorteo Extraordinario de Navidad se celebra el **martes 22 de diciembre de 2026**. Cada décimo cuesta 20 euros. Esta guía recoge lo que paga cada premio, cuánto se queda Hacienda y cómo se cobra.
+El Sorteo Extraordinario de Navidad se celebra el **martes 22 de diciembre de 2026**. Cada décimo cuesta 20 euros. Esta guía recoge lo que paga cada premio, cuánto se queda Hacienda y cómo se cobra. Para saber qué te toca a ti, usa el [comprobador de la Lotería de Navidad](/hacienda/comprobar-loteria-navidad/): escribes tu número y lo que juegas y te dice cuánto cobras limpio.
 
 ## Lo esencial
 
@@ -64,7 +64,7 @@ Si cobra una sola persona un décimo que en realidad es compartido, conviene dej
 
 - **Premios pequeños:** se pueden cobrar en cualquier administración de lotería.
 - **Premios grandes:** se cobran en las entidades bancarias que colaboran con Loterías y Apuestas del Estado, que te pedirán el DNI y el décimo original.
-- Tienes **tres meses** desde el día del sorteo para cobrar.
+- Tienes **tres meses** para cobrar, contados desde el día siguiente al sorteo: hasta el 23 de marzo de 2027.
 
 Guarda el décimo en buen estado: sin él no se puede cobrar el premio.
 
