@@ -25,8 +25,8 @@ export type Resultados = {
 
 export const RESULTADOS: Resultados = {
   estado: 'en-curso',
-  actualizado: '2026-12-22T11:55:00+01:00',
-  gordo: null,
+  actualizado: '2026-12-22T12:25:00+01:00',
+  gordo: '11076',
   segundo: '41078',
   tercero: null,
   cuartos: ['83256'],
