@@ -24,12 +24,12 @@ export type Resultados = {
 };
 
 export const RESULTADOS: Resultados = {
-  estado: 'pendiente',
-  actualizado: null,
+  estado: 'en-curso',
+  actualizado: '2026-12-22T10:35:00+01:00',
   gordo: null,
   segundo: null,
   tercero: null,
   cuartos: [],
-  quintos: [],
+  quintos: ['46081', '80438', '94529', '91256', '09445', '54028'],
   pedrea: [],
 };
