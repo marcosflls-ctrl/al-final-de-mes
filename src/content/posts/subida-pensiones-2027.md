@@ -2,15 +2,20 @@
 title: "Las pensiones subirán un 3,5 % en 2027: cuánto sube la tuya, las mínimas y la PNC"
 description: "Con el IPC de noviembre, las pensiones contributivas subirán un 3,5 % en 2027. Cuánto sube la tuya, qué pasa con las mínimas, la PNC y el IMV, y cuándo se cobra."
 date: 2026-10-18T20:00:00+02:00
-updated: 2026-12-15T12:00:00+01:00
+updated: 2026-12-23T10:00:00+01:00
 category: pensiones
 guia: true
-pendiente: true
 orden: 1
 tags: [pensiones, revalorizacion, 2027, ipc, jubilacion]
 sources:
   - name: "BOE: Ley General de la Seguridad Social, artículo 58 (revalorización de las pensiones)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a58"
+  - name: "BOE: Real Decreto-ley 46/2026, de revalorización de las pensiones para 2027 (16/12/2026)"
+    url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373"
+  - name: "65ymas: la subida de las pensiones de 2027, aprobada definitivamente (22/12/2026)"
+    url: "https://www.65ymas.com/economia/pensiones/alivio-11-millones-pensionistas-subida-2027-definitiva_88771_102.html"
+  - name: "65ymas: tabla con la subida de todas las pensiones en 2027 (16/12/2026)"
+    url: "https://www.65ymas.com/economia/pensiones/tabla-subida-todas-pensiones-2027-paga-minima-maxima_88581_102.html"
   - name: "Infobae: las pensiones mantienen su subida del 3,5 % en 2027 pese a la revisión a la baja del IPC de noviembre (15/12/2026)"
     url: "https://www.infobae.com/espana/2026/12/15/las-pensiones-mantienen-su-subida-del-35-en-2027-pese-a-la-revision-a-la-baja-del-ipc-de-noviembre/"
   - name: "Infobae: así quedan las pensiones de 2027, de las no contributivas a las de jubilación y el IMV (15/12/2026)"
@@ -47,9 +52,9 @@ image: /img/articulos/subida-pensiones-2027.webp
 imageAlt: "¿Cuánto subirán las pensiones en 2027? Subida, mínimas y PNC"
 ---
 
-<!-- ACTUALIZAR: 1) hecho el 30/10 con el IPC adelantado de octubre (4,9 %). 2) hecho el 27/11 con el IPC adelantado de noviembre (4,1 %): subida del 3,5 %. 3) hecho el 15/12: IPC definitivo de noviembre (4,0 %), subida confirmada del 3,5 % y cuantías anunciadas de las mínimas y la PNC. 4) cuando salga en el BOE (y tras la convalidación del 22/12): poner pendiente: false, enlazar el BOE y comprobar las cuantías. -->
+<!-- ACTUALIZAR: 1) hecho el 30/10 con el IPC adelantado de octubre (4,9 %). 2) hecho el 27/11 con el IPC adelantado de noviembre (4,1 %): subida del 3,5 %. 3) hecho el 15/12: IPC definitivo de noviembre (4,0 %), subida confirmada del 3,5 % y cuantías anunciadas de las mínimas y la PNC. 4) hecho el 23/12: Real Decreto-ley 46/2026 (BOE del 16/12), convalidado el 22/12; cuantías del anexo. Próximo: nada hasta la subida de 2028. -->
 
-**Las pensiones contributivas subirán un 3,5 % en enero de 2027.** El INE confirmó el 15 de diciembre el IPC definitivo de noviembre, un 4,0 % (una décima menos que el adelantado), y la media de los doce meses sigue en el 3,5 %. Ese mismo día, el Consejo de Ministros tenía previsto aprobar el real decreto-ley de la subida; después lo tiene que convalidar el Congreso, previsiblemente el 22 de diciembre. La subida será definitiva cuando se publique en el BOE, y aquí lo actualizaremos.
+**Las pensiones contributivas subirán un 3,5 % en enero de 2027.** El INE confirmó el 15 de diciembre el IPC definitivo de noviembre, un 4,0 % (una décima menos que el adelantado), y la media de los doce meses sigue en el 3,5 %. **Ya es oficial:** la subida está en el [Real Decreto-ley 46/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373), publicado en el BOE el 16 de diciembre, y la Diputación Permanente del Congreso lo convalidó el 22 de diciembre por 63 votos a favor y 6 en contra.
 
 ## Lo esencial
 
@@ -95,7 +100,7 @@ Ejemplos con la subida del 3,5 %, en 14 pagas. Son cálculos de esta web; la cif
 | 1.500 € | 1.552,50 € | +52,50 € | +735 € |
 | 2.000 € | 2.070 € | +70 € | +980 € |
 
-**La pensión máxima**, que en 2026 es de 3.359,60 € al mes en 14 pagas, pasará a unos **3.481 €** (3.481,10 €, según la estimación del Ivie). Sube algo más que el resto porque la reforma de las pensiones le suma cada año 0,115 puntos a la subida general. Su cuantía final se fija en la misma norma que la subida.
+**La pensión máxima**, que en 2026 es de 3.359,60 € al mes en 14 pagas, pasa a **3.481 €** al mes (48.734 € al año), según el real decreto-ley. Sube algo más que el resto porque la reforma de las pensiones le suma cada año 0,115 puntos a la subida general.
 
 Si todavía no te has jubilado y quieres saber cuánto cobrarás, usa la [calculadora de la pensión de jubilación](/pensiones/calculadora-jubilacion/).
 
@@ -109,22 +114,22 @@ En 2026 las pensiones mínimas subieron un **7 %** (un 7,07 % la de jubilación 
 | Mínima de jubilación, con cónyuge a cargo | 17.592,40 € | 1.256,60 € |
 | No contributiva (jubilación e incapacidad) | 8.803,20 € | 628,80 € |
 
-En 2027 volverán a subir más que el IPC, porque es el último año del plan de la reforma de las pensiones (Real Decreto-ley 2/2023). Según los cálculos publicados el 27 de noviembre, las mínimas y las no contributivas subirán **entre un 8,8 % y un 14,2 %**, según el tipo, y el ingreso mínimo vital, un **14,1 %**. Las reglas son estas:
+En 2027 volverán a subir más que el IPC, porque es el último año del plan de la reforma de las pensiones (Real Decreto-ley 2/2023). Según el real decreto-ley, las mínimas y las no contributivas subirán **entre un 8,8 % y un 14,2 %**, según el tipo, y el ingreso mínimo vital, un **14,1 %**. Las reglas son estas:
 
 - **Pensión no contributiva (PNC) e ingreso mínimo vital:** en 2027 tienen que llegar al **75 % del umbral de la pobreza** de un hogar de una persona. El ingreso mínimo vital va unido a la PNC: en 2026, un adulto solo cobra hasta 733,60 € al mes (más en [la guía del ingreso mínimo vital](/paro/ingreso-minimo-vital-2026/)).
 - **Pensiones mínimas:** la de jubilación con cónyuge a cargo tiene que llegar en 2027 al **umbral de la pobreza de un hogar de dos adultos**. Las demás mínimas suben en proporción.
 
-Estas subidas no son automáticas como la general: las fija el real decreto-ley de revalorización. Estas son las cuantías de 2027 publicadas el 15 de diciembre, a falta de que salgan en el BOE:
+Estas subidas no son automáticas como la general: las fija el real decreto-ley de revalorización. Estas son las cuantías de 2027 que fija el Real Decreto-ley 46/2026:
 
 | Pensión (2027) | Al mes (14 pagas) | Al año | Subida |
 |---|---|---|---|
-| Mínima de jubilación (65 años o más), sin cónyuge | Unos 1.019 € | Unos 14.266 € | 8,84 % |
+| Mínima de jubilación (65 años o más), sin cónyuge | 1.019 € | 14.266 € | 8,84 % |
 | Mínima de jubilación, con cónyuge no a cargo | 967,30 € | 13.542,20 € | 8,84 % |
 | Mínima de jubilación, con cónyuge a cargo | 1.434,90 € | 20.088,60 € | 14,2 % |
 | No contributiva (jubilación e invalidez) | 717,50 € | 10.045 € | 14,09 % |
-| Pensión máxima | 3.481,10 € | 48.735,40 € | 3,615 % |
+| Pensión máxima | 3.481 € | 48.734 € | 3,61 % |
 
-*Cuantías mensuales según la información publicada por Infobae el 15 de diciembre; las anuales son cálculos de esta web (× 14 pagas). La pensión máxima es una estimación del Ivie. Las confirmaremos con el BOE.*
+*Cuantías anuales del anexo del Real Decreto-ley 46/2026, según 65ymas; las mensuales son el resultado de dividirlas entre 14 pagas. Las mínimas que no aparecen aquí (viudedad, orfandad, incapacidad) están en el anexo del BOE.*
 
 El ingreso mínimo vital sube un **14,1 %**, pero lo que cobra cada hogar depende de cuántos lo forman y de sus ingresos.
 
@@ -142,8 +147,8 @@ Solo cambiará en 2027 si el Gobierno actualiza el IPREM. Mientras no lo haga, s
 | 27 de noviembre | IPC adelantado de noviembre (4,1 %): la subida queda en el 3,5 % |
 | 29 de noviembre | Elecciones generales |
 | 15 de diciembre | IPC definitivo de noviembre (4,0 %) y el Consejo de Ministros aprueba el real decreto-ley |
-| 22 de diciembre (previsto) | Lo convalida la Diputación Permanente del Congreso |
-| Diciembre | Publicación en el BOE |
+| 16 de diciembre | Se publica en el BOE (Real Decreto-ley 46/2026) |
+| 22 de diciembre | Lo convalida la Diputación Permanente del Congreso |
 | 1 de enero de 2027 | La subida se aplica desde ese día |
 | Hacia el 25 de enero | Primera pensión con la subida |
 
@@ -155,7 +160,7 @@ Puedes ver qué día ingresa cada banco la pensión en [cuándo se cobra la pens
 
 ## Preguntas frecuentes
 
-**¿Cuánto subirá la pensión no contributiva en 2027?** Más que el IPC, porque tiene que llegar al 75 % del umbral de la pobreza de una persona sola. Un **14,09 %**: pasa de 628,80 € a **717,50 € al mes** en 14 pagas, unos 10.045 € al año, según las cuantías publicadas el 15 de diciembre.
+**¿Cuánto subirá la pensión no contributiva en 2027?** Más que el IPC, porque tiene que llegar al 75 % del umbral de la pobreza de una persona sola. Un **14,09 %**: pasa de 628,80 € a **717,50 € al mes** en 14 pagas, unos 10.045 € al año, según el Real Decreto-ley 46/2026.
 
 **¿Hay paga compensatoria si la inflación sube más de lo previsto?** No. Con el sistema actual, la subida se calcula con la inflación ya conocida de los doce meses anteriores, así que no hace falta compensar después.
 
