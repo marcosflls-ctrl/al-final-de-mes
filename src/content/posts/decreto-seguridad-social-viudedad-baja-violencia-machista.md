@@ -67,4 +67,4 @@ La ampliación de los anticipos del Fondo de Garantía del Pago de Alimentos, de
 - **Publicación en el BOE:** de ahí saldrán la fecha de entrada en vigor, los requisitos exactos y los trámites para pedir cada prestación.
 - **Detalles pendientes:** cómo se acreditará la convivencia para la viudedad y qué supuestos concretos cubre la CUME. Tampoco se conoce el alcance de las nuevas coberturas por menopausia y catástrofes.
 
-Si estás pendiente de otras medidas con las elecciones de por medio, tienes el balance de lo aprobado y lo propuesto en [Pensiones y elecciones del 29N](/pensiones/pensiones-elecciones-29n-balance-y-propuestas/).
+Las cuantías de este año están en la [subida de las pensiones en 2027](/pensiones/subida-pensiones-2027/).

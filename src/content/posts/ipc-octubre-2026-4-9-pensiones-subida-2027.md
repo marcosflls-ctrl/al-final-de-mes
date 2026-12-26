@@ -3,6 +3,7 @@ title: "IPC de octubre al 4,9%: así afecta a tu pensión"
 description: "El INE estima que la inflación de octubre se queda en el 4,9%, igual que en septiembre. Calculamos qué supone para la subida de las pensiones en 2027."
 date: 2026-10-30T11:27:18+00:00
 category: pensiones
+noindex: true
 tags: ["ipc", "inflacion", "pensiones-2027", "ine", "precios"]
 pendiente: false
 image: /img/datos/ipc-octubre-2026-4-9-pensiones-subida-2027.webp
@@ -39,7 +40,7 @@ Según el INE, hay fuerzas en los dos sentidos.
 - El gas, que sube más que hace un año.
 - Los combustibles líquidos, como el gasóleo de calefacción. Suben cuando hace un año bajaron.
 
-Si quieres ver cómo está el gas en la factura, lo explicamos en [El gas supera los 100 €/MWh](/luz/gas-supera-100-euros-mwh-factura-luz/). Para los carburantes, mira [gasolina y diésel: caros hasta abril](/luz/gasolina-diesel-precio-alto-hasta-abril-brent/).
+Para los carburantes, mira [gasolina y diésel: caros hasta abril](/luz/gasolina-diesel-precio-alto-hasta-abril-brent/).
 
 ## ¿Cómo ha evolucionado el IPC este año?
 

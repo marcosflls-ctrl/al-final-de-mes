@@ -19,7 +19,7 @@ const { Content } = await render(post);
 const d = post.data;
 const cat = CATEGORIES[d.category];
 const url = `${SITE.url}/${d.category}/${post.id}/`;
-const related = relacionados(post, all, 3);
+const related = relacionados(post, all.filter((p) => !p.data.noindex), 3);
 const img = d.image ?? `/img/portadas/${d.category}.webp`;
 const autorUrl = `/autor/${SITE.author.slug}/`;
 // La portada en 16:9, 4:3 y 1:1 (si existen los recortes), como recomienda Google para Discover

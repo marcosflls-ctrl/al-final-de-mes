@@ -3,6 +3,7 @@ title: "Black Friday 2026: tus derechos y cómo detectar falsas rebajas"
 description: "El Black Friday es el 27 de noviembre. El precio tachado debe ser el más bajo de los 30 días anteriores; tienes 14 días para devolver lo comprado por internet."
 date: 2026-10-21T00:00:00+02:00
 category: hacienda
+noindex: true
 guia: true
 orden: 11
 tags: [black-friday, consumo, devoluciones, garantia, compras]

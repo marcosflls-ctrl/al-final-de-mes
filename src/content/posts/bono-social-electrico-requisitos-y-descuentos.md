@@ -1,28 +1,30 @@
 ---
-title: "Bono social eléctrico 2026: requisitos, descuentos y cómo pedirlo"
-description: "Descuento del 42,5 % en la luz (57,5 % si eres vulnerable severo) hasta el 31 de diciembre de 2026. Quién puede pedirlo, límites de renta y dónde se solicita."
+title: "Bono social eléctrico 2027: requisitos, descuentos y cómo pedirlo"
+description: "Descuento del 42,5 % en la luz (57,5 % si eres vulnerable severo) hasta el 31 de enero de 2027. Quién puede pedirlo, límites de renta y dónde se solicita."
 date: 2026-10-18T21:01:00+02:00
-updated: 2026-11-13T19:30:00+01:00
+updated: 2026-12-26T20:00:00+01:00
 category: luz
 guia: true
 orden: 2
 tags: [bono-social, luz, pvpc, ayudas, factura-electrica]
 image: /img/articulos/bono-social-electrico-requisitos-y-descuentos.webp
-imageAlt: "Bono social eléctrico 2026: requisitos, descuentos y cómo pedirlo"
+imageAlt: "Bono social eléctrico 2027: requisitos, descuentos y cómo pedirlo"
 sources:
+  - name: "BOE: Real Decreto-ley 49/2026, de 21 de diciembre (artículo 17: prórroga de los descuentos hasta el 31 de enero de 2027)"
+    url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787"
   - name: "Ministerio para la Transición Ecológica: requisitos, descuentos y límites de consumo del bono social"
     url: "https://www.miteco.gob.es/es/energia/pobreza-energetica/pe-001/requisitos.html"
   - name: "BOE: Real Decreto 897/2017, de 6 de octubre, que regula el consumidor vulnerable y el bono social (duración y renovación, artículos 9 y 10)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2017-11505"
 ---
 
-<!-- ACTUALIZAR: los descuentos del 42,5 % y el 57,5 % están prorrogados hasta el 31 de diciembre de 2026. Si se prorrogan de nuevo o bajan al 35 % y 50 % en 2027, cambiar título, entradilla y tabla. -->
+<!-- ACTUALIZAR: los descuentos del 42,5 % y el 57,5 % están prorrogados hasta el 31 de enero de 2027 (RDL 49/2026). Si se prorrogan de nuevo o bajan al 35 % y 50 % en febrero, cambiar título, entradilla y tabla. -->
 
-El **bono social eléctrico** es un descuento en la factura de la luz para hogares con pocos ingresos y para algunos colectivos, como las familias numerosas. Hasta el **31 de diciembre de 2026** el descuento es del **42,5 %** y del **57,5 %** para los hogares en situación más grave, según el Ministerio para la Transición Ecológica.
+El **bono social eléctrico** es un descuento en la factura de la luz para hogares con pocos ingresos y para algunos colectivos, como las familias numerosas. Hasta el **31 de enero de 2027** el descuento es del **42,5 %** y del **57,5 %** para los hogares en situación más grave. Acababa en diciembre, pero el Gobierno lo ha alargado un mes con el Real Decreto-ley 49/2026.
 
 ## Lo esencial
 
-- **Descuento:** 42,5 % (vulnerable) o 57,5 % (vulnerable severo) hasta el 31 de diciembre de 2026. Si no se prorroga, bajaría al 35 % y al 50 %.
+- **Descuento:** 42,5 % (vulnerable) o 57,5 % (vulnerable severo) hasta el 31 de enero de 2027. Si no se vuelve a prorrogar, bajaría al 35 % y al 50 %.
 - **Requisito básico:** tener la **tarifa regulada (PVPC)** con una comercializadora de referencia, en tu vivienda habitual y con hasta 10 kW de potencia.
 - **Quién puede pedirlo:** hogares por debajo de un límite de renta, familias numerosas, pensionistas con la pensión mínima y beneficiarios del ingreso mínimo vital.
 - **Dónde:** en una **comercializadora de referencia**, no en tu compañía de mercado libre.
@@ -30,7 +32,7 @@ El **bono social eléctrico** es un descuento en la factura de la luz para hogar
 
 ## Cuánto descuenta
 
-| Situación | Descuento hasta el 31/12/2026 | Después, si no se prorroga |
+| Situación | Descuento hasta el 31/01/2027 | Después, si no se prorroga |
 |---|---|---|
 | Consumidor vulnerable | 42,5 % | 35 % |
 | Consumidor vulnerable severo | 57,5 % | 50 % |

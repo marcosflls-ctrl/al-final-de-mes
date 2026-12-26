@@ -3,6 +3,7 @@ title: "Pensión media de jubilación: 1.577,6 € en octubre"
 description: "La Seguridad Social pagó 14.539,9 millones en octubre, un 6,3% más. La pensión media de jubilación sube a 1.577,6 € al mes y la del sistema, a 1.376,14 €."
 date: 2026-10-27T10:40:35+00:00
 category: pensiones
+noindex: true
 tags: ["pensiones", "jubilacion", "pension-media", "seguridad-social", "nomina"]
 pendiente: false
 image: /img/datos/pension-media-jubilacion-octubre-2026-1577-euros.webp
@@ -52,7 +53,7 @@ Las pensiones de jubilación suman **10.692 millones**, casi tres cuartas partes
 
 Entre enero y septiembre de 2026 hubo **282.221 altas** de jubilación. De ellas, un **11,5%** fueron jubilaciones demoradas voluntarias, 6,7 puntos más que en 2019. La edad media de acceso es de **65,4 años**, frente a los 64,4 de 2019. Además, el 68,9% de los nuevos jubilados (194.386) se retiró con la edad ordinaria.
 
-Si estás cerca de retirarte, mira cómo afectan los coeficientes a tu pensión en [nuestra guía sobre jubilación a final de 2026](/pensiones/jubilacion-final-2026-esperar-2027-coeficientes/). Para estimar tu caso, usa la [calculadora de jubilación](/pensiones/calculadora-jubilacion/).
+Si estás cerca de retirarte, mira cómo afectan los coeficientes a tu pensión en [nuestra guía de jubilación anticipada](/pensiones/jubilacion-anticipada-2027/). Para estimar tu caso, usa la [calculadora de jubilación](/pensiones/calculadora-jubilacion/).
 
 El Ministerio también da el tiempo medio de resolución en septiembre: **9,63 días** para la jubilación y **9,78 días** para la viudedad. El plazo máximo legal es de 90 días en ambos casos.
 

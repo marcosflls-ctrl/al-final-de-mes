@@ -4,6 +4,7 @@ description: "IRPF, IVA, pensiones, alquiler, salario mínimo y luz: lo que prop
 date: 2026-10-20T17:00:00+02:00
 updated: 2026-11-13T10:30:00+01:00
 category: hacienda
+noindex: true
 guia: true
 orden: 2
 tags: [elecciones-29n, partidos, pp, psoe, vox, sumar, comparativa]

@@ -3,6 +3,7 @@ title: "El PP propone IVA 0 % en la cesta básica y 10 % en la energía"
 description: "El PP propone quitar el IVA a los alimentos básicos, bajarlo al 10 % en la energía y deflactar el IRPF. Es una propuesta: hoy no cambia nada en tu bolsillo."
 date: 2026-10-14T23:58:13+00:00
 category: hacienda
+noindex: true
 tags: [iva, irpf, inflacion, cesta-de-la-compra, pp]
 pendiente: true
 sources:

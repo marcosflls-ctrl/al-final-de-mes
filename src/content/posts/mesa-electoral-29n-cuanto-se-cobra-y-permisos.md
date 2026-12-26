@@ -3,6 +3,7 @@ title: "Mesa electoral el 29N: cuánto se cobra y qué permisos tienes"
 description: "La dieta sube a 75 €, tienes el día libre pagado y cinco horas menos de trabajo el lunes. Cuándo puedes librarte y qué pasa si no vas."
 date: 2026-10-20T23:00:00+02:00
 category: paro
+noindex: true
 guia: true
 orden: 6
 tags: [elecciones-29n, mesa-electoral, permisos-laborales, elecciones]

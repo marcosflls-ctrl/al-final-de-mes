@@ -4,6 +4,7 @@ description: "IVA, IRPF, pensiones, vivienda, luz y autónomos: lo que dice el p
 date: 2026-10-20T17:00:00+02:00
 updated: 2026-11-13T10:00:00+01:00
 category: hacienda
+noindex: true
 guia: true
 orden: 3
 tags: [elecciones-29n, pp, partidos, impuestos, pensiones, vivienda]

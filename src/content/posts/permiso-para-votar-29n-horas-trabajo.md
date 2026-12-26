@@ -4,6 +4,7 @@ description: "Si trabajas el domingo 29 de noviembre tienes hasta cuatro horas p
 date: 2026-10-20T23:00:00+02:00
 updated: 2026-11-13T10:00:00+01:00
 category: paro
+noindex: true
 guia: true
 orden: 7
 tags: [elecciones-29n, permisos-laborales, elecciones, trabajo]

@@ -3,6 +3,7 @@ title: "Huelga 11-N: los autónomos no tienen derecho a ella"
 description: "Uatae y UPTA piden a los autónomos cerrar el 11-N; ATA no. Legalmente no tienen derecho a huelga y cerrar con empleados puede ser cierre patronal."
 date: 2026-10-27T11:01:36+00:00
 category: paro
+noindex: true
 tags: ["autonomos", "huelga-general", "11-n", "alquiler", "cierre-patronal"]
 pendiente: false
 image: /img/articulos/huelga-11n-autonomos-sin-derecho-cierre-patronal.webp

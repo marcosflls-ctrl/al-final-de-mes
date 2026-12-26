@@ -146,4 +146,4 @@ Tienes más ideas en el artículo sobre [las deducciones y límites para pagar m
 
 - **Fechas oficiales de la campaña:** llegarán con la orden del modelo 100, previsiblemente en marzo de 2027.
 - **Deducción por alquiler:** confirmada; el decreto se convalidó el 12 de noviembre.
-- **Elecciones del 29N:** lo que propone cada partido sobre el IRPF está en la [guía de impuestos y elecciones](/hacienda/impuestos-elecciones-29n-balance-y-propuestas/).
+- **Lo nuevo de 2027:** lo que ya está aprobado está en [qué cambia el 1 de enero de 2027](/hacienda/que-cambia-el-1-de-enero-de-2027/).

@@ -4,6 +4,7 @@ description: "El IVA de los alimentos, el IRPF del ahorro, el impuesto a la banc
 date: 2026-10-16T21:46:00+00:00
 updated: 2026-11-13T10:00:00+01:00
 category: hacienda
+noindex: true
 guia: true
 orden: 1
 tags: [impuestos, irpf, iva, elecciones-29n, partidos, legislatura]

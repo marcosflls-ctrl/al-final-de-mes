@@ -4,6 +4,7 @@ description: "Los decretos de alquiler que cayeron, los que siguen en vigor y lo
 date: 2026-10-16T17:55:00+00:00
 updated: 2026-11-13T10:30:00+01:00
 category: vivienda
+noindex: true
 guia: true
 orden: 1
 tags: [vivienda, alquiler, elecciones-29n, partidos, legislatura, decreto-vivienda]

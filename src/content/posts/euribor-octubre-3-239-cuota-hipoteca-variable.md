@@ -3,6 +3,7 @@ title: "Euríbor de octubre al 3,239%: cuánto sube tu cuota"
 description: "El euríbor cierra octubre en el 3,239%, más de un punto sobre hace un año. Con revisión anual, la cuota sube entre 110 y 200 € al mes; con semestral, entre 55 y 95 €."
 date: 2026-10-30T17:14:11+00:00
 category: vivienda
+noindex: true
 tags: ["euribor", "hipoteca-variable", "cuota-hipoteca", "bce", "banco-de-espana"]
 pendiente: false
 image: /img/datos/euribor-octubre-3-239-cuota-hipoteca-variable.webp
@@ -66,7 +67,7 @@ Tu escritura o la última comunicación del banco dicen qué índice y qué dife
 
 ## ¿Y si voy a firmar una hipoteca ahora?
 
-El euríbor diario está en el 3,306%, según el texto de ABC. Esa cifra puede estar influida por la decisión del BCE de mantener los tipos en el 2,5%, como cuenta [este artículo sobre la reunión del BCE](/vivienda/bce-mantiene-tipos-2-5-hipoteca-subida-diciembre/).
+El euríbor diario está en el 3,306%, según el texto de ABC. Esa cifra puede estar influida por la decisión del BCE de mantener los tipos en el 2,5%.
 
 Laura Martínez, portavoz de iAhorro, apunta que el BCE podría subir los tipos en diciembre y que el euríbor acabaría el año por encima del dato actual. Es una previsión de la plataforma, no una decisión tomada. El BCE decide el 17 de diciembre.
 

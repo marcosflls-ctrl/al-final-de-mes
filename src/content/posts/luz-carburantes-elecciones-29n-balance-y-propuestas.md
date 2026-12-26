@@ -4,6 +4,7 @@ description: "Las rebajas de impuestos por la guerra de Irán, el descuento de 2
 date: 2026-10-16T21:35:00+00:00
 updated: 2026-11-13T10:00:00+01:00
 category: luz
+noindex: true
 guia: true
 orden: 1
 tags: [luz, carburantes, gasolina, elecciones-29n, partidos, legislatura, nucleares]

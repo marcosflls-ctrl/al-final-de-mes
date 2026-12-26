@@ -4,6 +4,7 @@ description: "En qué coinciden y en qué chocan PP y Vox sobre IRPF, IVA, pensi
 date: 2026-10-20T17:00:00+02:00
 updated: 2026-11-13T10:30:00+01:00
 category: hacienda
+noindex: true
 guia: true
 orden: 5
 tags: [elecciones-29n, pp, vox, partidos, impuestos, pensiones]
