@@ -3,6 +3,7 @@ title: "EPA: récord de 22,85 millones de ocupados y paro al 10,2%"
 description: "El INE cifra en 22.852.600 los ocupados, un récord, tras sumar 73.600 empleos en verano. El paro sube en 95.900 personas y la tasa llega al 10,2%."
 date: 2026-10-27T10:39:48+00:00
 category: paro
+noindex: true
 tags: ["epa", "paro", "empleo", "ine", "mercado-laboral"]
 pendiente: false
 image: /img/datos/epa-tercer-trimestre-2026-ocupados-paro-10-2.webp

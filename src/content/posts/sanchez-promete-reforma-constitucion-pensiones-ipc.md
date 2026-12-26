@@ -3,6 +3,7 @@ title: "Sánchez promete blindar en la Constitución pensiones al IPC"
 description: "Pedro Sánchez promete reformar la Constitución en la próxima legislatura para blindar las pensiones y su subida con el IPC. Es una promesa electoral, no una norma."
 date: 2026-10-26T22:43:51+00:00
 category: pensiones
+noindex: true
 tags: ["pensiones", "ipc", "revalorizacion", "elecciones-29n", "constitucion"]
 pendiente: true
 image: /img/articulos/sanchez-promete-reforma-constitucion-pensiones-ipc.webp

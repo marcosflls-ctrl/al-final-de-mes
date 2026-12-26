@@ -4,6 +4,7 @@ description: "Alquiler, pensiones, salario mínimo, jornada e impuestos: lo que 
 date: 2026-10-20T17:00:00+02:00
 updated: 2026-11-13T10:30:00+01:00
 category: hacienda
+noindex: true
 guia: true
 orden: 4
 tags: [elecciones-29n, psoe, partidos, vivienda, pensiones, salario-minimo]

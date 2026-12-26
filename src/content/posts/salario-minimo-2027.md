@@ -1,95 +1,101 @@
 ---
-title: "Salario mínimo 2027: cuánto podría subir y cuándo se cobra"
-description: "El SMI está en 1.221 € en 14 pagas. Para 2027 aún no hay cifra: cuánto quedaría con cada subida que se baraja, cuándo se aprueba y desde cuándo se cobra."
+title: "Salario mínimo 2027: 1.286 € al mes, 65 € más que en 2026"
+description: "El SMI de 2027 es de 1.286 € en 14 pagas (18.004 € al año), un 5,3 % más. Cuánto queda limpio, desde cuándo se cobra y qué pasa si ya ganas más."
 date: 2026-10-18T00:05:00+02:00
+updated: 2026-12-26T20:00:00+01:00
 category: paro
 guia: true
-pendiente: true
 orden: 3
 tags: [smi, salario-minimo, 2027, nomina, sueldo-neto]
 sources:
+  - name: "BOE: Real Decreto 1013/2026, de 18 de noviembre, por el que se fija el salario mínimo interprofesional para 2027"
+    url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189"
+  - name: "BOE: Real Decreto-ley 38/2026, de 17 de noviembre, con la deducción para que el salario mínimo de 2027 no pague IRPF"
+    url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120"
+  - name: "La Moncloa: referencia del Consejo de Ministros del 17 de noviembre de 2026"
+    url: "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/171126-rueda-prensa-consejo-ministros.aspx"
   - name: "BOE: Real Decreto 126/2026, por el que se fija el salario mínimo interprofesional para 2026"
     url: "https://www.boe.es/boe/dias/2026/02/19/pdfs/BOE-A-2026-3815.pdf"
   - name: "BOE: Estatuto de los Trabajadores, artículo 27 (salario mínimo interprofesional)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a27"
   - name: "BOE: Ley de Enjuiciamiento Civil, artículo 607 (embargo de sueldos)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323#a607"
-  - name: "Idealista: el Congreso avala la exención fiscal del salario mínimo (18/03/2026)"
-    url: "https://www.idealista.com/news/node/889414"
-  - name: "Artículo 14: Díaz da de plazo a los expertos hasta primeros de noviembre (08/10/2026)"
-    url: "https://www.articulo14.es/economia/diaz-da-de-plazo-a-los-expertos-hasta-el-1-de-noviembre-para-que-planteen-la-subida-del-smi-20261008.html"
-  - name: "Artículo 14: 2,5 millones de trabajadores esperan saber cuánto cobrarán en 2027 (12/10/2026)"
-    url: "https://www.articulo14.es/economia/el-salario-minimo-vuelve-a-cambiar-en-2027-25-millones-de-trabajadores-esperan-saber-cuanto-cobraran-20261012.html"
-image: /img/articulos/salario-minimo-2027.webp
-imageAlt: "Salario mínimo 2027: cuánto podría subir y cuándo se cobra"
+image: /img/datos/salario-minimo-2027.webp
+imageAlt: "Salario mínimo 2027: 1.286 € al mes, 65 € más que en 2026"
 ---
 
-<!-- ACTUALIZAR: 1) cuando los expertos entreguen su informe (finales de octubre o primeros de noviembre), 2) cuando el Gobierno anuncie la cifra, 3) cuando se publique el Real Decreto en el BOE (entonces pendiente: false y cambiar el título a "Salario mínimo 2027: X € al mes"). -->
+<!-- ACTUALIZAR: hecho el 26/12/2026 con el Real Decreto 1013/2026. Próximo: cuando salga la Orden de cotización de 2027, repasar el neto (tipos de la Seguridad Social del trabajador). -->
 
-**El salario mínimo de 2027 todavía no está decidido.** Hoy es de **1.221 € brutos al mes en 14 pagas** (17.094 € al año), y el Gobierno quiere fijar la nueva cifra antes de las elecciones del 29 de noviembre. Esta guía recoge lo que se sabe y se actualizará en cuanto haya cifra oficial.
+**El salario mínimo de 2027 es de 1.286 € brutos al mes en 14 pagas**, 18.004 € al año. Son 65 € más al mes que en 2026, un 5,3 % más. Es oficial: lo fija el Real Decreto 1013/2026 y se aplica desde el **1 de enero de 2027**.
 
 ## Lo esencial
 
-- **Salario mínimo actual (2026):** 1.221 € al mes en 14 pagas, 17.094 € al año. Si cobras en 12 pagas, son 1.424,50 € al mes.
-- **2027:** aún sin cifra. Los expertos de Trabajo entregarán su recomendación hacia finales de octubre o primeros de noviembre. Los sindicatos piden un 7 %.
-- **Desde cuándo:** la subida se aplica desde el 1 de enero de 2027, aunque el decreto se apruebe más tarde. Lo que no se haya cobrado se paga después como atrasos.
-- **A quién afecta:** a unos 2,5 millones de asalariados, según el Gobierno.
+- **Cuánto:** 1.286 € al mes en 14 pagas. Si cobras las extras repartidas en 12 pagas, 1.500,33 € al mes.
+- **Limpio:** unos **1.188 € al mes** y las dos pagas extra casi íntegras, porque en 2027 no se descuenta IRPF.
+- **Desde cuándo:** desde el 1 de enero. Tiene que notarse ya en la nómina de enero.
+- **A quién afecta:** a unos 2,7 millones de personas, según el Gobierno.
 
-## Cuánto es el salario mínimo hoy
+## Cuánto es el salario mínimo en 2027
 
-El Real Decreto 126/2026, publicado en el BOE el 19 de febrero, fija para 2026 estas cuantías, con efectos desde el 1 de enero:
+| Concepto | 2026 | 2027 |
+|---|---|---|
+| Al mes (14 pagas) | 1.221 € | **1.286 €** |
+| Al mes (12 pagas, con las extras repartidas) | 1.424,50 € | **1.500,33 €** |
+| Al año | 17.094 € | **18.004 €** |
+| Al día | 40,70 € | **42,87 €** |
+| Empleadas del hogar por horas | 9,55 € por hora | **10,06 € por hora** |
+| Eventuales y temporeros (hasta 120 días en la misma empresa) | 57,82 € por jornada | **60,88 € por jornada** |
 
-| Concepto | Cuantía 2026 |
-|---|---|
-| Al mes (14 pagas) | 1.221 € |
-| Al mes (12 pagas, con las extras repartidas) | 1.424,50 € |
-| Al año | 17.094 € |
-| Al día | 40,70 € |
-| Empleadas del hogar por horas | 9,55 € por hora trabajada |
-| Eventuales y temporeros (contratos de hasta 120 días) | 57,82 € por jornada |
+Son cifras para una jornada completa. Si trabajas menos horas, te corresponde la parte proporcional:
 
-Son cifras para una jornada completa. Con media jornada, el mínimo es la mitad.
+| Jornada | Al mes (14 pagas) | Al año |
+|---|---|---|
+| Completa | 1.286 € | 18.004 € |
+| Tres cuartos (75 %) | 964,50 € | 13.503 € |
+| Media (50 %) | 643 € | 9.002 € |
+| Un cuarto (25 %) | 321,50 € | 4.501 € |
 
-## Cuánto podría subir en 2027
+## Cuánto queda limpio
 
-No hay cifra oficial. Estas son las subidas que se están barajando, aplicadas al salario mínimo actual. **Son cálculos de ejemplo, no cifras aprobadas:**
+En 2027 quien cobra el salario mínimo **no paga IRPF, y tampoco se lo retienen en la nómina**. Es la gran novedad: en 2026 se descontaba algo cada mes y había que esperar a la declaración de la renta para recuperarlo.
 
-| Subida | Por qué esa cifra | Al mes (14 pagas) | Al año | Diferencia al mes |
-|---|---|---|---|---|
-| 3,1 % | La misma subida que en 2026 | unos 1.259 € | unos 17.624 € | +38 € |
-| 3,5 % | IPC medio del año, según Cinco Días | unos 1.264 € | unos 17.692 € | +43 € |
-| 4,9 % | IPC adelantado de septiembre | unos 1.281 € | unos 17.932 € | +60 € |
-| 7 % | Lo que piden UGT y CC OO | unos 1.307 € | unos 18.291 € | +86 € |
+Solo se descuenta la parte de la Seguridad Social que paga el trabajador, un 6,52 % con contrato indefinido:
 
-Las organizaciones empresariales piden una subida mucho más pequeña: para 2026, CEOE y Cepyme propusieron un 1,5 %. Más detalles en [la propuesta de los sindicatos](/paro/los-sindicatos-piden-subir-el-smi-un-7-hasta-1-307-euros-en-14-pagas/) y en [cuándo darán su cifra los expertos](/paro/smi-2027-los-expertos-daran-su-cifra-a-finales-de-octubre/).
+| Con contrato indefinido, en 14 pagas | Bruto | Seguridad Social | Limpio |
+|---|---|---|---|
+| Cada mes normal | 1.286 € | 97,82 € | **1.188,18 €** |
+| Cada paga extra | 1.286 € | 0 € | **1.286 €** |
+| Todo el año | 18.004 € | 1.173,86 € | **16.830,14 €** |
 
-## Cómo y cuándo se aprueba
+*Cálculo de esta web. La cotización de las extras se descuenta repartida en los doce meses, por eso la paga extra llega entera. Usa los tipos de 2026 con la subida del MEI ya aprobada; la Orden de cotización de 2027 aún no se ha publicado.*
 
-1. **Informe de los expertos.** La comisión asesora del Ministerio de Trabajo se reunió el 8 de octubre y tiene hasta finales de octubre o primeros de noviembre para proponer una subida. Debe tener en cuenta la inflación, la productividad, la situación de la economía y el objetivo de que el salario mínimo llegue al 60 % del salario medio.
-2. **Negociación.** Trabajo consulta la cifra con sindicatos y empresarios.
-3. **Real Decreto.** El Gobierno lo aprueba en el Consejo de Ministros y se publica en el BOE. Puede hacerlo aunque no haya acuerdo con los empresarios, porque el Estatuto de los Trabajadores (artículo 27) le encarga fijarlo cada año.
+### ¿Y si cobro un poco más que el mínimo?
 
-En los últimos años el decreto se ha aprobado ya entrado el año. El de 2026, por ejemplo, salió en febrero.
+También hay rebaja, pero menor. La deducción es de **1.033,58 €** al año hasta 18.004 € y baja poco a poco hasta desaparecer en 23.171,89 €. A partir de ahí no se aplica. Tampoco vale si tienes otras rentas de más de 6.500 € al año, por ejemplo de un alquiler.
 
-## Desde cuándo se cobra la subida
+## Desde cuándo se cobra
 
-**Desde el 1 de enero de 2027.** Si el decreto se publica más tarde, la empresa paga la diferencia de los meses anteriores como atrasos, normalmente en la nómina siguiente. Así pasó en 2026: el decreto se publicó el 19 de febrero con efectos desde el 1 de enero.
+**Desde el 1 de enero de 2027.** Este año el decreto se aprobó en noviembre, así que no debería haber atrasos. Si tu nómina de enero sigue con la cifra antigua, la empresa te debe la diferencia desde el día 1.
 
-Si ya cobras más que el salario mínimo nuevo, sumando todo lo que recibes en un año, la subida no tiene por qué cambiar tu nómina. La ley permite a la empresa compensarla con otros complementos que ya pagas.
+## ¿Me suben el sueldo si ya gano más?
 
-## Cuánto queda neto con el salario mínimo
+Depende de lo que cobres **en todo el año**, no solo del sueldo base:
 
-Con el salario mínimo de 2026 y contrato indefinido, una persona soltera y sin hijos cobra limpio, después de la Seguridad Social y el IRPF:
+- **Si sumando todo ganas menos de 18.004 €** a jornada completa, te lo tienen que subir hasta esa cantidad.
+- **Si ya ganas más**, la empresa no está obligada a subirte nada. La ley le permite compensar la subida con otros conceptos que ya te paga, como la antigüedad o un plus.
 
-- **Unos 1.091 € al mes** en las nóminas normales.
-- **Unos 1.184 €** en cada paga extra.
-
-En la nómina se retienen unos 37 € al mes de IRPF, unos 523 € al año. Pero **ese dinero se recupera en la declaración de la renta**: desde 2026 hay una deducción de hasta 590,89 € para quien cobra el salario mínimo o poco más, que se aplica al hacer la declaración y no en la nómina. Por eso conviene presentar la declaración de la renta de 2026 (en la primavera de 2027) aunque no estés obligado.
-
-Para otros casos (hijos, otro contrato, 12 pagas), usa la [calculadora de sueldo neto](/hacienda/calculadora-sueldo-neto/).
+Solo cuenta el dinero. Lo que te den en especie, como la comida o el alojamiento, no puede usarse para pagarte menos del mínimo.
 
 ## Para qué más sirve el salario mínimo
 
-Además de ser el sueldo más bajo que se puede pagar, el salario mínimo marca **la parte del sueldo que no se puede embargar**. Si te embargan la nómina por una deuda, lo que cobras hasta el salario mínimo queda protegido. Sobre lo que pasa de ahí se aplica una escala: el 30 % de lo que va hasta el doble del salario mínimo, el 50 % hasta el triple, y porcentajes más altos por encima (artículo 607 de la Ley de Enjuiciamiento Civil). Las deudas por pensión de alimentos de los hijos tienen otras reglas.
+Marca **la parte del sueldo que no se puede embargar**. En 2027, si tienes una deuda, los primeros 1.286 € quedan protegidos. Sobre lo que pasa de ahí se aplica una escala: el 30 % de lo que va hasta el doble del salario mínimo, el 50 % hasta el triple y porcentajes más altos por encima. Las deudas por la pensión de alimentos de los hijos tienen otras reglas.
 
-Cuando suba el salario mínimo en 2027, subirá también esa cantidad protegida.
+Ojo con las ayudas de tu comunidad o tu ayuntamiento que usan el salario mínimo como límite de renta: el decreto dice que siguen con la cifra anterior, salvo que ellos decidan cambiarla.
+
+## Preguntas frecuentes
+
+**¿Tengo que hacer algo para que no me retengan IRPF?** En principio, no: la empresa calcula la retención con la regla nueva. Si en enero te descuentan IRPF cobrando el mínimo todo el año, pregunta en la empresa.
+
+**¿Y la declaración de la renta de 2026?** Esa va con las reglas de 2026. Si cobraste el salario mínimo y te retuvieron, preséntala en primavera aunque no estés obligado: hay una deducción de hasta 590,89 € y puede salirte a devolver.
+
+Las demás novedades del año están en [qué cambia el 1 de enero de 2027](/hacienda/que-cambia-el-1-de-enero-de-2027/).

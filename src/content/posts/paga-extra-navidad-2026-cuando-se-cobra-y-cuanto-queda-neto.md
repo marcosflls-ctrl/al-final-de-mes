@@ -83,4 +83,4 @@ La parte de la paga extra que has generado hasta tu salida se te paga en el fini
 ## Lo que queda por saber
 
 - **Tu fecha exacta** depende de tu convenio o de tu banco, en el caso de los pensionistas.
-- **Pensiones de 2027:** la subida de enero se conocerá con el IPC de noviembre, a finales de ese mes. Lo tienes en la [guía de pensiones y elecciones](/pensiones/pensiones-elecciones-29n-balance-y-propuestas/).
+- **Pensiones de 2027:** las contributivas suben un 3,5 % en enero. Las cuantías están en la [subida de las pensiones en 2027](/pensiones/subida-pensiones-2027/).

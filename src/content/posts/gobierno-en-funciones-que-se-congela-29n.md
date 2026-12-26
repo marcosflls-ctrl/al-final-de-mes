@@ -3,6 +3,7 @@ title: "Gobierno en funciones tras el 29N: qué se congela en tu bolsillo"
 description: "Pensiones, salario mínimo, presupuestos y ayudas: qué puede aprobar un Gobierno en funciones, qué tiene que esperar y las fechas que vienen tras el 29N."
 date: 2026-10-20T23:00:00+02:00
 category: hacienda
+noindex: true
 guia: true
 orden: 8
 tags: [elecciones-29n, gobierno-en-funciones, presupuestos, pensiones, smi]

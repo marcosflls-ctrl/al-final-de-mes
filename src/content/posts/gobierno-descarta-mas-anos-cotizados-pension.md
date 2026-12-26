@@ -50,7 +50,7 @@ Según el Gobierno, nada de esto cambiará. Si alguna vez se tocara, tendría qu
 
 Saiz también confirmó que el SMI volverá a subir en 2027 y que seguirá exento de IRPF. No dio cifra. El anuncio podría llegar antes de las elecciones del 29 de noviembre, según la información de Infobae.
 
-Ya te contamos [qué dijo el Gobierno sobre la exención en el IRPF del SMI](/paro/smi-2027-exento-irpf-gobierno-confirma-deduccion/). En nuestra guía del [salario mínimo 2027](/paro/salario-minimo-2027/) tienes lo que se sabe de la subida.
+El salario mínimo de 2027 ya es oficial y no paga IRPF: tienes las cifras en nuestra guía del [salario mínimo 2027](/paro/salario-minimo-2027/).
 
 ## ¿Qué puedes hacer ahora?
 

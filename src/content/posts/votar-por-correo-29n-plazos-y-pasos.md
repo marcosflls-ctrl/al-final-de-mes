@@ -3,6 +3,7 @@ title: "Votar por correo el 29N: plazos y pasos para que tu voto llegue"
 description: "Pide el voto por correo hasta el 19 de noviembre y envíalo hasta el 25: cómo solicitarlo, qué recibirás en casa y los errores que anulan el voto."
 date: 2026-10-20T23:00:00+02:00
 category: hacienda
+noindex: true
 guia: true
 orden: 7
 tags: [elecciones-29n, voto-por-correo, correos, elecciones]

@@ -19,7 +19,7 @@ sources:
 
 Si vives de alquiler y tu base imponible no llega a 33.007,20 euros, el IRPF te dejará deducir el 10% de lo que pagas por la vivienda habitual. El máximo es de **1.163 euros al año** y solo lo alcanzas con una base imponible de hasta 23.007,20 euros. Así lo recoge el Real Decreto-ley 29/2026, publicado en el BOE el 7 de octubre, según informa El Mundo.
 
-**Ya es definitivo:** el Congreso **convalidó el decreto el 12 de noviembre** en la Diputación Permanente, por 35 votos a 34. La deducción sigue en vigor. Lo explicamos en [vivienda y elecciones del 29N](/vivienda/vivienda-elecciones-29n-balance-y-propuestas/).
+**Ya es definitivo:** el Congreso **convalidó el decreto el 12 de noviembre** en la Diputación Permanente, por 35 votos a 34. La deducción sigue en vigor.
 
 ## ¿Cuánto te puedes deducir?
 

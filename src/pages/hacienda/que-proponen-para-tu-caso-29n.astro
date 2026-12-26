@@ -20,7 +20,7 @@ const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'WebApplication', name: titulo, url, applicationCategory: 'ReferenceApplication', operatingSystem: 'Any', inLanguage: 'es-ES', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } },
 ];
 ---
-<Base title={titulo} description={descripcion} jsonLd={jsonLd}>
+<Base title={titulo} description={descripcion} jsonLd={jsonLd} noindex>
   <nav class="breadcrumbs"><a href="/">Inicio</a> › <a href="/hacienda/">Hacienda</a></nav>
   <article class="pagina">
     <h1>Qué proponen los partidos para tu caso</h1>

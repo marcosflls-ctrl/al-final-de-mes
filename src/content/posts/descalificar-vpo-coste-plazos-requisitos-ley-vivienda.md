@@ -72,4 +72,4 @@ Esto importa antes de vender o alquilar. Mientras la casa siga protegida, el pre
 
 ## Qué queda pendiente
 
-Tu caso depende de la normativa de tu comunidad y de tu plan de vivienda. Empieza por pedir la nota simple y localizar la calificación definitiva, porque ahí está la fecha de partida de todos los plazos. Si estás dudando entre vender o quedarte, tienes [nuestra guía para comparar comprar o alquilar](/vivienda/comprar-o-alquilar/). Y si buscas una vivienda con precio limitado, mira los [700 pisos de Madrid en alquiler con opción a compra](/vivienda/madrid-berrocales-700-viviendas-alquiler-opcion-compra/).
+Tu caso depende de la normativa de tu comunidad y de tu plan de vivienda. Empieza por pedir la nota simple y localizar la calificación definitiva, porque ahí está la fecha de partida de todos los plazos. Si estás dudando entre vender o quedarte, tienes [nuestra guía para comparar comprar o alquilar](/vivienda/comprar-o-alquilar/).

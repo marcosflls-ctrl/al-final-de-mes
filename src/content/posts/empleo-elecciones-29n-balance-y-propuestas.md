@@ -4,6 +4,7 @@ description: "El salario mínimo, la reforma del paro, la jornada de 37,5 horas 
 date: 2026-10-16T21:44:00+00:00
 updated: 2026-11-13T10:00:00+01:00
 category: paro
+noindex: true
 guia: true
 orden: 1
 tags: [empleo, smi, salario-minimo, jornada-laboral, subsidio, elecciones-29n, partidos]

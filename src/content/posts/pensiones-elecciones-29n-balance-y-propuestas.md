@@ -4,6 +4,7 @@ description: "Las subidas de la legislatura, los decretos que cayeron en el Cong
 date: 2026-10-16T17:45:00+00:00
 updated: 2026-11-13T10:00:00+01:00
 category: pensiones
+noindex: true
 guia: true
 orden: 1
 tags: [pensiones, elecciones-29n, revalorizacion, partidos, legislatura]

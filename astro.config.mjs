@@ -9,7 +9,7 @@ const sinIndexar = new Set();
 const lastmod = {};
 for (const f of fs.readdirSync('src/content/posts').filter((f) => f.endsWith('.md'))) {
   const head = fs.readFileSync(`src/content/posts/${f}`, 'utf8').split('\n---', 2)[0];
-  const get = (k) => (head.match(new RegExp(`^${k}:\\s*["']?([^"'\\n]+)`, 'm')) || [])[1];
+  const get = (k) => (head.match(new RegExp(`^${k}:\\s*["']?([^"'\\r\\n]+)`, 'm')) || [])[1];
   if (/^draft:\s*true/m.test(head)) continue; // los borradores no se publican
   if (/^noindex:\s*true/m.test(head)) { sinIndexar.add(`/${get('category')}/${f.replace(/\.md$/, '')}/`); continue; } // fuera de Google
   const fecha = get('updated') || get('date');
@@ -61,7 +61,7 @@ export default defineConfig({
     filter: (page) => {
       const ruta = new URL(page).pathname;
       // /gasolina/ retirada de Google en diciembre de 2026 (puesto 30-90 sin clics); sigue abierta para quien la visite
-      return !page.includes('/buscar/') && !page.includes('/gasolina/') && !page.includes('/hacienda/comisiones-fondos/') && !sinIndexar.has(ruta) && !sueldoSinIndexar(ruta);
+      return !page.includes('/buscar/') && !page.includes('/gasolina/') && !page.includes('/hacienda/comisiones-fondos/') && !page.includes('/hacienda/que-proponen-para-tu-caso-29n/') && !sinIndexar.has(ruta) && !sueldoSinIndexar(ruta);
     },
     serialize: (item) => {
       const ruta = new URL(item.url).pathname;

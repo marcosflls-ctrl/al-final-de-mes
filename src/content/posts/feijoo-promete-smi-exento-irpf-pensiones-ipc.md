@@ -3,6 +3,7 @@ title: "Feijóo promete SMI exento de IRPF y pensiones con el IPC"
 description: "El líder del PP promete, si gobierna tras el 29N, que toda subida del SMI quede exenta de IRPF por ley y que las pensiones suban cada año con el IPC."
 date: 2026-10-23T10:32:56+00:00
 category: paro
+noindex: true
 tags: ["smi", "irpf", "pensiones", "elecciones-29n", "pp"]
 pendiente: true
 image: /img/articulos/feijoo-promete-smi-exento-irpf-pensiones-ipc.webp

@@ -3,6 +3,7 @@ title: "Huelga general 11N: descuento de sueldo y cotización"
 description: "Si haces huelga el 11 de noviembre, tu empresa te descuenta ese día de sueldo y no cotizas. No puede preguntarte antes si vas ni sustituirte con ETT."
 date: 2026-10-26T17:26:59+00:00
 category: paro
+noindex: true
 tags: ["huelga-general", "11-de-noviembre", "nomina", "derechos-laborales", "seguridad-social"]
 pendiente: false
 image: /img/articulos/huelga-general-11-noviembre-sueldo-descuento-cotizacion.webp

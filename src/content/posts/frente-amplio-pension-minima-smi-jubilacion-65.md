@@ -3,6 +3,7 @@ title: "Frente Amplio propone pensión mínima igual al SMI: 1.221 €"
 description: "Frente Amplio propone que ninguna pensión baje del SMI (1.221 €) y volver a jubilarse a los 65. Es una promesa electoral para el 29N, no una medida aprobada."
 date: 2026-10-24T17:30:25+00:00
 category: pensiones
+noindex: true
 tags: ["pensiones", "frente-amplio", "elecciones-29n", "salario-minimo", "jubilacion-a-los-65"]
 pendiente: true
 image: /img/datos/frente-amplio-pension-minima-smi-jubilacion-65.webp
